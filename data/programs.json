@@ -203,7 +203,7 @@
     "u": "https://phd.tech.au.dk/for-applicants/apply-here",
     "l": "未明确",
     "g": "未明确",
-    "d": "岗位制，按 GSTS 公告；2026-11-27 复核：Food Science「NMR Foodomics」已于 2026-11-26 截止、「蔬菜氮素流失」截止 2026-12-01；Agroecology「干旱热浪农业脆弱性」截止 2027-01-10",
+    "d": "岗位制，按 GSTS 公告；2026-11-29 复核：Food Science「NMR Foodomics」已于 2026-11-26 截止、「蔬菜氮素流失」截止 2026-12-01；Agroecology「干旱热浪农业脆弱性」截止 2027-01-10、「高植酸酶玉米」截止 2027-01-05",
     "o": "jobs",
     "s": "https://phd.tech.au.dk/for-applicants/apply-here"
   },
@@ -384,5 +384,15 @@
     "d": "随岗位滚动",
     "o": "jobs",
     "s": "https://www.universiteitleiden.nl/en/vacancies"
+  },
+  "CAM_BBSRC": {
+    "n": "University of Cambridge：BBSRC Biosciences DTP",
+    "u": "https://bbsrcdtp.lifesci.cam.ac.uk/how-apply",
+    "l": "按剑桥大学英语要求（申请时不必提交证明，录取后如适用再补交）",
+    "g": "通常须获或预期获 high 2:1（偏高的二等一级）荣誉学士或同等；相关学科英国同等硕士及格即超过大学最低要求",
+    "d": "2027 入学：2026-12-08；每人最多申请 2 个 Targeted/iCASE 项目",
+    "dd": "2026-12-08",
+    "o": "cycle",
+    "s": "https://bbsrcdtp.lifesci.cam.ac.uk/how-apply"
   }
 }
