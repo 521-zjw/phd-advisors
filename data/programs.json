@@ -394,5 +394,34 @@
     "dd": "2026-12-08",
     "o": "cycle",
     "s": "https://bbsrcdtp.lifesci.cam.ac.uk/how-apply"
+  },
+  "UCD_GGHA": {
+    "n": "UC Davis Horticulture and Agronomy 研究生组",
+    "u": "https://ggha.ucdavis.edu/admissions",
+    "l": "TOEFL iBT 80（2026-01-21 起新版 4.5）/ IELTS 7.0 / Duolingo 115（研究生院最低要求）",
+    "g": "3.0（研究生院最低；GGHA 招生页未另列）",
+    "d": "2027 年秋季：优先录取兼校园奖学金 2027-01-05；一般截止 2027-03-15（此后可能不再评审）。GRE 不要求也不接受",
+    "dd": "2027-03-15",
+    "o": "cycle",
+    "s": "https://grad.ucdavis.edu/programs/ghag"
+  },
+  "READING": {
+    "n": "University of Reading School of Agriculture, Policy and Development 博士",
+    "u": "https://www.reading.ac.uk/apd/phd/how-to-apply",
+    "l": "未在学院申请页单列；2027 研究生简章写多数博士项目 IELTS 6.5，部分为 7.0",
+    "g": "通常至少二等一荣誉学士或同等；不少申请人另有硕士良好成绩",
+    "d": "未公布固定截止日期；多数 10 月入学，也可在学年中开始。须提交研究计划并建议填写 1–2 位导师",
+    "o": "none",
+    "s": "https://www.reading.ac.uk/apd/phd/how-to-apply"
+  },
+  "PURDUE_FS": {
+    "n": "Purdue Food Science 博士",
+    "u": "https://ag.purdue.edu/department/foodsci/graduate-program.html",
+    "l": "TOEFL iBT 80（2026-01-21 前；阅读 19、听力 14、口语 18、写作 18）或新版总分 4.0（阅读 4.0、听力 3.5、口语 3.5、写作 4.0）/ IELTS 6.5（阅读 6.5、听力 6.0、口语 6.0、写作 5.5）/ Duolingo 115（各分项 115）",
+    "g": "3.0（直博学士起点为 3.5）",
+    "d": "国际生海外申请秋季入学 4 月 15 日；奖学金考虑 1 月 15 日。博士 GRE 建议 Verbal 146 / Quantitative 144 / Analytical 4.0",
+    "dd": "2027-04-15",
+    "o": "cycle",
+    "s": "https://ag.purdue.edu/department/foodsci/graduate-program.html"
   }
 }

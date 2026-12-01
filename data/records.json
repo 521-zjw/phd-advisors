@@ -10,7 +10,7 @@
     "k": "PC",
     "h": "https://agnr.umd.edu/about/directory/vijay-tiwari",
     "p": "UMD",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
     "v": "2026-12-01",
     "s": "https://umdwheatgenomics.weebly.com/opportunities.html",
@@ -134,9 +134,9 @@
     "k": "F",
     "h": "https://www.grains.k-state.edu/about/people/faculty/dogan-hulya/index.html",
     "p": "KSU_GFS",
-    "f": false,
+    "f": true,
     "a": "2026-11-10",
-    "v": "2026-11-10"
+    "v": "2026-12-01"
   },
   {
     "id": "us-siliveru",
@@ -209,7 +209,7 @@
     "k": "AC",
     "h": "https://www.agronomy.k-state.edu/about/people/faculty/lollato-romulo/",
     "p": "KSU_GRAD",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
     "v": "2026-12-01"
   },
@@ -467,9 +467,9 @@
     "k": "PC",
     "h": "https://www.rothamsted.ac.uk/people/alison-lovegrove",
     "p": "SWBIO",
-    "f": false,
+    "f": true,
     "a": "2026-11-10",
-    "v": "2026-11-10"
+    "v": "2026-12-01"
   },
   {
     "id": "uk-broadley",
@@ -662,7 +662,7 @@
     "k": "AC",
     "h": "https://www.professoren.tum.de/en/asseng-senthold",
     "p": "TUM",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
     "v": "2026-12-01"
   },
@@ -782,7 +782,7 @@
     "k": "PC",
     "h": "https://www.ipk-gatersleben.de/en/research/molecular-genetics/seed-development",
     "p": "IPK",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
     "v": "2026-12-01"
   },
@@ -1430,7 +1430,7 @@
     "k": "PC",
     "h": "https://pure.au.dk/portal/en/persons/hbp%40agro.au.dk/",
     "p": "AU_TECH",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
     "v": "2026-12-01",
     "s": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/engineering-high-phytase-maize-for-improved-mineral-bioavailability-through-gene-editing-and-protein-design",
@@ -1478,7 +1478,7 @@
     "k": "AC",
     "h": "https://pure.au.dk/portal/en/persons/mathiasn.andersen%40agro.au.dk/",
     "p": "AU_TECH",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
     "v": "2026-12-01"
   },
@@ -1868,7 +1868,7 @@
     "k": "PC",
     "h": "https://umr1095.clermont.hub.inrae.fr/rubriques-verticales2/informations-pratiques/annuaire/g/girousse-christine",
     "p": "INRAE",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
     "v": "2026-12-01"
   },
@@ -1883,7 +1883,7 @@
     "k": "AC",
     "h": "https://umr1095.clermont.hub.inrae.fr/rubriques-verticales2/informations-pratiques/annuaire/a/allard-vincent",
     "p": "INRAE",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
     "v": "2026-12-01"
   },
@@ -2839,5 +2839,97 @@
     "s": "https://bbsrcdtp.lifesci.cam.ac.uk/project-reference-trg27-pla-jk2",
     "ad": "https://bbsrcdtp.lifesci.cam.ac.uk/project-reference-trg27-pla-jk2",
     "add": "2026-12-08"
+  },
+  {
+    "id": "us-dubcovsky",
+    "n": "Jorge Dubcovsky",
+    "t": "Distinguished Professor",
+    "r": "小麦分子遗传与育种；程序鉴定提高籽粒蛋白的 Gpc-B1，实验室当前研究性状包括籽粒品质与营养价值，以及开花、抗冻、抗旱与抗病",
+    "i": "University of California, Davis",
+    "d": "Department of Plant Sciences",
+    "c": "美国",
+    "k": "PC",
+    "h": "https://agronomy.ucdavis.edu/people/jorge-dubcovsky",
+    "p": "UCD_GGHA",
+    "f": true,
+    "a": "2026-12-01",
+    "v": "2026-12-01",
+    "s": "https://dubcovskylab.ucdavis.edu/"
+  },
+  {
+    "id": "us-liu-shuyu",
+    "n": "Shuyu Liu",
+    "t": "Professor",
+    "r": "硬质与软质小麦及燕麦育种；官方目标性状包括面包制作品质（end-use quality for bread making）与干旱耐受，以及锈病、白粉病和黑森瘿蚊抗性",
+    "i": "Texas A&M University",
+    "d": "Soil and Crop Sciences",
+    "c": "美国",
+    "k": "PC",
+    "h": "https://agrilifepeople.tamu.edu/people/view/11321",
+    "p": "TAMU",
+    "f": true,
+    "a": "2026-12-01",
+    "v": "2026-12-01"
+  },
+  {
+    "id": "us-simsek",
+    "n": "Senay Simsek",
+    "t": "Professor and Head; Dean's Chair in Food Science",
+    "r": "谷物与籽粒品质，碳水化合物结构-功能关系，以及烘焙工业中谷物来源功能配料的利用",
+    "i": "Purdue University",
+    "d": "Food Science",
+    "c": "美国",
+    "k": "FC",
+    "h": "https://ag.purdue.edu/department/foodsci/simsek-lab.html",
+    "p": "PURDUE_FS",
+    "f": true,
+    "a": "2026-12-01",
+    "v": "2026-12-01",
+    "s": "https://ag.purdue.edu/department/foodsci/research-expertise.html"
+  },
+  {
+    "id": "uk-tosi",
+    "n": "Paola Tosi",
+    "t": "Associate Professor",
+    "r": "小麦等谷物籽粒贮藏蛋白（含硬粒小麦 LMW-GS）的沉积动力学、加工品质，以及生物与非生物环境对谷物品质的影响",
+    "i": "University of Reading",
+    "d": "Department of Crop Science",
+    "c": "英国",
+    "k": "PC",
+    "h": "https://www.reading.ac.uk/crop-science/our-staff/paola-tosi",
+    "p": "READING",
+    "f": true,
+    "a": "2026-12-01",
+    "v": "2026-12-01"
+  },
+  {
+    "id": "uk-king-ian",
+    "n": "Ian King",
+    "t": "Professor of Cereal Genomics",
+    "r": "把野生及远缘种中具有农艺或科学价值的遗传变异导入小麦，并将所得种质分发给育种与研究使用（含 Thinopyrum 等小麦野生近缘渐渗）",
+    "i": "University of Nottingham",
+    "d": "Nottingham BBSRC Wheat Research Centre",
+    "c": "英国",
+    "k": "PC",
+    "h": "https://www.nottingham.ac.uk/wrc/about-us/meet-the-team.aspx",
+    "p": "NOTT",
+    "f": false,
+    "a": "2026-12-01",
+    "v": "2026-12-01"
+  },
+  {
+    "id": "uk-grewal",
+    "n": "Surbhi Grewal",
+    "t": "Associate Professor",
+    "r": "小麦与野生近缘种（含 Thinopyrum intermedium、Th. elongatum、Th. bessarabicum）渐渗系的 SNP/KASP 标记与细胞遗传学",
+    "i": "University of Nottingham",
+    "d": "School of Biosciences",
+    "c": "英国",
+    "k": "PC",
+    "h": "https://www.nottingham.ac.uk/biosciences/people/surbhi.grewal",
+    "p": "NOTT",
+    "f": false,
+    "a": "2026-12-01",
+    "v": "2026-12-01"
   }
 ]
