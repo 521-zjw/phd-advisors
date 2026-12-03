@@ -10,9 +10,9 @@
     "k": "PC",
     "h": "https://agnr.umd.edu/about/directory/vijay-tiwari",
     "p": "UMD",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://umdwheatgenomics.weebly.com/opportunities.html",
     "ad": "https://umdwheatgenomics.weebly.com/opportunities.html"
   },
@@ -29,7 +29,7 @@
     "p": "UMD",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://umdwheatgenomics.weebly.com/opportunities.html",
     "ad": "https://umdwheatgenomics.weebly.com/opportunities.html"
   },
@@ -134,9 +134,9 @@
     "k": "F",
     "h": "https://www.grains.k-state.edu/about/people/faculty/dogan-hulya/index.html",
     "p": "KSU_GFS",
-    "f": false,
+    "f": true,
     "a": "2026-11-10",
-    "v": "2026-11-10"
+    "v": "2026-12-01"
   },
   {
     "id": "us-siliveru",
@@ -209,7 +209,7 @@
     "k": "AC",
     "h": "https://www.agronomy.k-state.edu/about/people/faculty/lollato-romulo/",
     "p": "KSU_GRAD",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
     "v": "2026-12-01"
   },
@@ -331,10 +331,11 @@
     "p": "NRP_JIC",
     "f": true,
     "a": "2026-11-10",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://biodtp.norwichresearchpark.ac.uk/projects/protein-use-efficiency-in-wheat-for-reduced-agricultural-greenhouse-gas-emissions-griffiths_j27case/",
     "ad": "https://biodtp.norwichresearchpark.ac.uk/projects/protein-use-efficiency-in-wheat-for-reduced-agricultural-greenhouse-gas-emissions-griffiths_j27case/",
-    "add": "2026-11-30"
+    "add": "2026-11-30",
+    "x": "已截止"
   },
   {
     "id": "uk-uauy",
@@ -349,7 +350,7 @@
     "p": "NRP_JIC",
     "f": true,
     "a": "2026-11-10",
-    "v": "2026-12-01"
+    "v": "2026-12-04"
   },
   {
     "id": "uk-borrill",
@@ -364,7 +365,7 @@
     "p": "NRP_JIC",
     "f": true,
     "a": "2026-11-10",
-    "v": "2026-12-01"
+    "v": "2026-12-04"
   },
   {
     "id": "uk-seung",
@@ -467,9 +468,9 @@
     "k": "PC",
     "h": "https://www.rothamsted.ac.uk/people/alison-lovegrove",
     "p": "SWBIO",
-    "f": false,
+    "f": true,
     "a": "2026-11-10",
-    "v": "2026-11-10"
+    "v": "2026-12-01"
   },
   {
     "id": "uk-broadley",
@@ -662,7 +663,7 @@
     "k": "AC",
     "h": "https://www.professoren.tum.de/en/asseng-senthold",
     "p": "TUM",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
     "v": "2026-12-01"
   },
@@ -782,7 +783,7 @@
     "k": "PC",
     "h": "https://www.ipk-gatersleben.de/en/research/molecular-genetics/seed-development",
     "p": "IPK",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
     "v": "2026-12-01"
   },
@@ -1069,7 +1070,7 @@
     "p": "UNIBAS",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-01",
+    "v": "2026-12-02",
     "s": "https://careers.unibas.ch/job/Basel-PhD-position-in-Plant-Microbiome-Interactions-Dep_/1377279657/",
     "ad": "https://careers.unibas.ch/job/Basel-PhD-position-in-Plant-Microbiome-Interactions-Dep_/1377279657/",
     "x": "已截止"
@@ -1430,9 +1431,9 @@
     "k": "PC",
     "h": "https://pure.au.dk/portal/en/persons/hbp%40agro.au.dk/",
     "p": "AU_TECH",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/engineering-high-phytase-maize-for-improved-mineral-bioavailability-through-gene-editing-and-protein-design",
     "ad": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/engineering-high-phytase-maize-for-improved-mineral-bioavailability-through-gene-editing-and-protein-design",
     "add": "2027-01-05"
@@ -1478,7 +1479,7 @@
     "k": "AC",
     "h": "https://pure.au.dk/portal/en/persons/mathiasn.andersen%40agro.au.dk/",
     "p": "AU_TECH",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
     "v": "2026-12-01"
   },
@@ -1868,7 +1869,7 @@
     "k": "PC",
     "h": "https://umr1095.clermont.hub.inrae.fr/rubriques-verticales2/informations-pratiques/annuaire/g/girousse-christine",
     "p": "INRAE",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
     "v": "2026-12-01"
   },
@@ -1883,7 +1884,7 @@
     "k": "AC",
     "h": "https://umr1095.clermont.hub.inrae.fr/rubriques-verticales2/informations-pratiques/annuaire/a/allard-vincent",
     "p": "INRAE",
-    "f": true,
+    "f": false,
     "a": "2026-11-10",
     "v": "2026-12-01"
   },
@@ -2380,10 +2381,11 @@
     "p": "NRP_JIC",
     "f": false,
     "a": "2026-11-11",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://biodtp.norwichresearchpark.ac.uk/projects/manipulating-meiotic-crossover-control-in-wheat-morgan_j27dtp/",
     "ad": "https://biodtp.norwichresearchpark.ac.uk/projects/manipulating-meiotic-crossover-control-in-wheat-morgan_j27dtp/",
-    "add": "2026-11-30"
+    "add": "2026-11-30",
+    "x": "已截止"
   },
   {
     "id": "uk-campbell",
@@ -2398,7 +2400,7 @@
     "p": "YBDTP",
     "f": true,
     "a": "2026-11-11",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://www.findaphd.com/phds/project/establishing-structure-function-relationships-and-economic-and-environmental-merits-of-arabinoxylan-materials-from-integrated-biorefineries/?p201735=",
     "ad": "https://www.findaphd.com/phds/project/establishing-structure-function-relationships-and-economic-and-environmental-merits-of-arabinoxylan-materials-from-integrated-biorefineries/?p201735=",
     "add": "2027-01-06"
@@ -2454,10 +2456,11 @@
     "p": "AU_TECH",
     "f": false,
     "a": "2026-11-15",
-    "v": "2026-12-01",
-    "s": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/agroecological-approaches-to-reduce-nitrogen-losses-in-vegetable-production",
-    "ad": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/agroecological-approaches-to-reduce-nitrogen-losses-in-vegetable-production",
-    "add": "2026-12-01"
+    "v": "2026-12-04",
+    "s": "https://phd.tech.au.dk/for-applicants/apply-here",
+    "ad": "https://phd.tech.au.dk/for-applicants/apply-here",
+    "add": "2026-12-01",
+    "x": "已截止"
   },
   {
     "id": "dk-wang-sheng",
@@ -2472,7 +2475,7 @@
     "p": "AU_TECH",
     "f": false,
     "a": "2026-11-15",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/new-paradigm-to-disentangle-hydrothermal-stresses-and-assess-regional-agricultural-vulnerability-to-drought-heatwave-events",
     "ad": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/new-paradigm-to-disentangle-hydrothermal-stresses-and-assess-regional-agricultural-vulnerability-to-drought-heatwave-events",
     "add": "2027-01-10"
@@ -2547,10 +2550,11 @@
     "p": "WUR",
     "f": false,
     "a": "2026-11-15",
-    "v": "2026-12-01",
-    "s": "https://www.wur.nl/en/vacancy/phd-candidate-child-eating-behaviour",
-    "ad": "https://www.wur.nl/en/vacancy/phd-candidate-child-eating-behaviour",
-    "add": "2026-11-30"
+    "v": "2026-12-04",
+    "s": "https://www.wur.nl/en/jobs/phd-jobs",
+    "ad": "https://www.wur.nl/en/jobs/phd-jobs",
+    "add": "2026-11-30",
+    "x": "已截止"
   },
   {
     "id": "uk-khimyak",
@@ -2565,10 +2569,11 @@
     "p": "NRP_UEA",
     "f": false,
     "a": "2026-11-15",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://biodtp.norwichresearchpark.ac.uk/projects/cracking-the-carbohydrate-code-how-carbohydrate-binding-modules-control-starch-digestion-khimyak_u27dtp/",
     "ad": "https://biodtp.norwichresearchpark.ac.uk/projects/cracking-the-carbohydrate-code-how-carbohydrate-binding-modules-control-starch-digestion-khimyak_u27dtp/",
-    "add": "2026-11-30"
+    "add": "2026-11-30",
+    "x": "已截止"
   },
   {
     "id": "uk-malone",
@@ -2583,10 +2588,11 @@
     "p": "NRP_JIC",
     "f": false,
     "a": "2026-11-16",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://biodtp.norwichresearchpark.ac.uk/projects/investigating-the-cry-for-help-effect-in-wheat-malone_j27dtp/",
     "ad": "https://biodtp.norwichresearchpark.ac.uk/projects/investigating-the-cry-for-help-effect-in-wheat-malone_j27dtp/",
-    "add": "2026-11-30"
+    "add": "2026-11-30",
+    "x": "已截止"
   },
   {
     "id": "uk-saunders",
@@ -2601,10 +2607,10 @@
     "p": "NRP_JIC",
     "f": false,
     "a": "2026-11-16",
-    "v": "2026-12-01",
-    "s": "https://biodtp.norwichresearchpark.ac.uk/projects/deciphering-critical-regulators-in-wheat-rust-immunity-saunders_j27dtp/",
-    "ad": "https://biodtp.norwichresearchpark.ac.uk/projects/deciphering-critical-regulators-in-wheat-rust-immunity-saunders_j27dtp/",
-    "add": "2026-11-30"
+    "v": "2026-12-04",
+    "s": "https://aries-dtp.ac.uk/studentships/saunders/",
+    "ad": "https://aries-dtp.ac.uk/studentships/saunders/",
+    "add": "2026-12-16"
   },
   {
     "id": "uk-nash",
@@ -2619,7 +2625,7 @@
     "p": "EXETER_EPSRC",
     "f": false,
     "a": "2026-11-16",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://www.exeter.ac.uk/v8media/recruitmentsites/documents/studentshipprojects/Structured_and_patterned_food_products_for_improved_flavour_sensation_and_nutrition_NASH_PAA_2027_grn_edited.pdf",
     "ad": "https://www.exeter.ac.uk/study/funding/award/?id=6020",
     "add": "2026-12-08"
@@ -2637,7 +2643,7 @@
     "p": "UNIL",
     "f": false,
     "a": "2026-11-17",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://career5.successfactors.eu/career?company=universitdP&career_job_req_id=23021&career_ns=job_listing",
     "ad": "https://career5.successfactors.eu/career?company=universitdP&career_job_req_id=23021&career_ns=job_listing"
   },
@@ -2673,7 +2679,7 @@
     "p": "YBDTP",
     "f": false,
     "a": "2026-11-18",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://www.yorkshirebiosciencedtp.ac.uk/apply/",
     "ad": "https://www.findaphd.com/phds/project/plant-protein-dietary-fibre-composites-how-amaranth-cell-wall-architecture-controls-protein-digestion-and-nutritional-functionality/?p201504=",
     "add": "2027-01-06"
@@ -2691,7 +2697,7 @@
     "p": "SLU",
     "f": false,
     "a": "2026-11-21",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-lantbruksvetenskap/",
     "ad": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-lantbruksvetenskap/",
     "add": "2026-12-11"
@@ -2709,7 +2715,7 @@
     "p": "TERRA_MED",
     "f": false,
     "a": "2026-11-23",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://terra-med.euroregio.eu/how-to-apply",
     "ad": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UM1_BALLINI-PHIM_TERRA-MED-OPTIBIO-PHIM-ITAP.pdf",
     "add": "2026-12-31"
@@ -2727,7 +2733,7 @@
     "p": "KU",
     "f": false,
     "a": "2026-11-23",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://workindenmark.jobnet.dk/find-job/f1a9412e-8643-42e1-a572-9ff21d459465",
     "ad": "https://workindenmark.jobnet.dk/find-job/f1a9412e-8643-42e1-a572-9ff21d459465",
     "add": "2027-01-31"
@@ -2745,7 +2751,7 @@
     "p": "INRAE",
     "f": false,
     "a": "2026-11-24",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://eng-mycsa.bordeaux-aquitaine.hub.inrae.fr/news/phd-safealtercheese",
     "ad": "https://jobs.inrae.fr/ot-31051",
     "add": "2026-12-17"
@@ -2763,7 +2769,7 @@
     "p": "TUHH",
     "f": false,
     "a": "2026-11-25",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://stellenportal.tuhh.de/q2po6",
     "ad": "https://stellenportal.tuhh.de/q2po6",
     "add": "2026-12-09"
@@ -2781,7 +2787,7 @@
     "p": "SLU",
     "f": false,
     "a": "2026-11-26",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-biologi2/",
     "ad": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-biologi2/",
     "add": "2027-01-04"
@@ -2799,10 +2805,11 @@
     "p": "LEIDEN",
     "f": false,
     "a": "2026-11-27",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://careers.universiteitleiden.nl/job/Leiden-PhD-in-Environmental-impacts-of-transitioning-toward-plant-rich-protein-production-&-consumption/17070-en_US/",
     "ad": "https://careers.universiteitleiden.nl/job/Leiden-PhD-in-Environmental-impacts-of-transitioning-toward-plant-rich-protein-production-&-consumption/17070-en_US/",
-    "add": "2026-12-11"
+    "add": "2026-12-11",
+    "x": "已截止"
   },
   {
     "id": "uk-boyd",
@@ -2817,7 +2824,7 @@
     "p": "CAM_BBSRC",
     "f": false,
     "a": "2026-11-29",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://bbsrcdtp.lifesci.cam.ac.uk/project-reference-ics27-nia-lb1",
     "ad": "https://bbsrcdtp.lifesci.cam.ac.uk/project-reference-ics27-nia-lb1",
     "add": "2026-12-08"
@@ -2835,9 +2842,119 @@
     "p": "CAM_BBSRC",
     "f": false,
     "a": "2026-11-29",
-    "v": "2026-12-01",
+    "v": "2026-12-04",
     "s": "https://bbsrcdtp.lifesci.cam.ac.uk/project-reference-trg27-pla-jk2",
     "ad": "https://bbsrcdtp.lifesci.cam.ac.uk/project-reference-trg27-pla-jk2",
     "add": "2026-12-08"
+  },
+  {
+    "id": "us-dubcovsky",
+    "n": "Jorge Dubcovsky",
+    "t": "Distinguished Professor",
+    "r": "小麦分子遗传与育种；程序鉴定提高籽粒蛋白的 Gpc-B1，实验室当前研究性状包括籽粒品质与营养价值，以及开花、抗冻、抗旱与抗病",
+    "i": "University of California, Davis",
+    "d": "Department of Plant Sciences",
+    "c": "美国",
+    "k": "PC",
+    "h": "https://agronomy.ucdavis.edu/people/jorge-dubcovsky",
+    "p": "UCD_GGHA",
+    "f": true,
+    "a": "2026-12-01",
+    "v": "2026-12-04",
+    "s": "https://dubcovskylab.ucdavis.edu/"
+  },
+  {
+    "id": "us-liu-shuyu",
+    "n": "Shuyu Liu",
+    "t": "Professor",
+    "r": "硬质与软质小麦及燕麦育种；官方目标性状包括面包制作品质（end-use quality for bread making）与干旱耐受，以及锈病、白粉病和黑森瘿蚊抗性",
+    "i": "Texas A&M University",
+    "d": "Soil and Crop Sciences",
+    "c": "美国",
+    "k": "PC",
+    "h": "https://agrilifepeople.tamu.edu/people/view/11321",
+    "p": "TAMU",
+    "f": true,
+    "a": "2026-12-01",
+    "v": "2026-12-01"
+  },
+  {
+    "id": "us-simsek",
+    "n": "Senay Simsek",
+    "t": "Professor and Head; Dean's Chair in Food Science",
+    "r": "谷物与籽粒品质，碳水化合物结构-功能关系，以及烘焙工业中谷物来源功能配料的利用",
+    "i": "Purdue University",
+    "d": "Food Science",
+    "c": "美国",
+    "k": "FC",
+    "h": "https://ag.purdue.edu/department/foodsci/simsek-lab.html",
+    "p": "PURDUE_FS",
+    "f": true,
+    "a": "2026-12-01",
+    "v": "2026-12-04",
+    "s": "https://ag.purdue.edu/department/foodsci/research-expertise.html"
+  },
+  {
+    "id": "uk-tosi",
+    "n": "Paola Tosi",
+    "t": "Associate Professor",
+    "r": "小麦等谷物籽粒贮藏蛋白（含硬粒小麦 LMW-GS）的沉积动力学、加工品质，以及生物与非生物环境对谷物品质的影响",
+    "i": "University of Reading",
+    "d": "Department of Crop Science",
+    "c": "英国",
+    "k": "PC",
+    "h": "https://www.reading.ac.uk/crop-science/our-staff/paola-tosi",
+    "p": "READING",
+    "f": true,
+    "a": "2026-12-01",
+    "v": "2026-12-01"
+  },
+  {
+    "id": "uk-king-ian",
+    "n": "Ian King",
+    "t": "Professor of Cereal Genomics",
+    "r": "把野生及远缘种中具有农艺或科学价值的遗传变异导入小麦，并将所得种质分发给育种与研究使用（含 Thinopyrum 等小麦野生近缘渐渗）",
+    "i": "University of Nottingham",
+    "d": "Nottingham BBSRC Wheat Research Centre",
+    "c": "英国",
+    "k": "PC",
+    "h": "https://www.nottingham.ac.uk/wrc/about-us/meet-the-team.aspx",
+    "p": "NOTT",
+    "f": false,
+    "a": "2026-12-01",
+    "v": "2026-12-01"
+  },
+  {
+    "id": "uk-grewal",
+    "n": "Surbhi Grewal",
+    "t": "Associate Professor",
+    "r": "小麦与野生近缘种（含 Thinopyrum intermedium、Th. elongatum、Th. bessarabicum）渐渗系的 SNP/KASP 标记与细胞遗传学",
+    "i": "University of Nottingham",
+    "d": "School of Biosciences",
+    "c": "英国",
+    "k": "PC",
+    "h": "https://www.nottingham.ac.uk/biosciences/people/surbhi.grewal",
+    "p": "NOTT",
+    "f": false,
+    "a": "2026-12-01",
+    "v": "2026-12-01"
+  },
+  {
+    "id": "uk-denby",
+    "n": "Katherine Denby",
+    "t": "Professor of Sustainable Crop Production; Director of CNAP",
+    "r": "苋属作物遗传与 C4 光合、营养籽粒与基因编辑；YBDTP 2027 课题 MAGIC Crops（英国试种营养、无麸质苋麦籽粒；仅限英国学生，需签证者不可申请）",
+    "i": "University of York",
+    "d": "Department of Biology; Centre for Novel Agricultural Products",
+    "c": "英国",
+    "k": "PC",
+    "h": "https://www.york.ac.uk/biology/people/katherine-denby/",
+    "p": "YBDTP",
+    "a": "2026-12-03",
+    "v": "2026-12-04",
+    "s": "https://www.yorkshirebiosciencedtp.ac.uk/apply/",
+    "ad": "https://www.findaphd.com/phds/project/magic-crops-from-genomic-discovery-to-climate-resilience-developing-nutritious-amaranth-for-the-uk/?p200781=",
+    "add": "2027-01-06",
+    "f": false
   }
 ]
