@@ -203,7 +203,7 @@
     "u": "https://phd.tech.au.dk/for-applicants/apply-here",
     "l": "未明确",
     "g": "未明确",
-    "d": "岗位制，按 GSTS 公告；2026-12-06 复核：官方 apply-here 列表仍注明修订于 2026-12-03。Food Science「NMR Foodomics」已于 2026-11-26 截止；「蔬菜氮素流失」截止 2026-12-01，已不在列表中。「干旱热浪农业脆弱性」截止仍为 2027-01-10 23:59 CET，「高植酸酶玉米」截止仍为 2027-01-05 CET。列表另有生物气、环境风险预测、机器人、奶牛青草及细胞分辨率代谢组等岗位，官方重点不在植物/作物或食品品质，未收录",
+    "d": "岗位制，按 GSTS 公告；2026-12-08 复核：官方 apply-here 列表注明修订于 2026-12-07。Food Science「NMR Foodomics」已于 2026-11-26 截止；「蔬菜氮素流失」截止 2026-12-01，已不在列表中。「干旱热浪农业脆弱性」截止仍为 2027-01-10 23:59 CET，「高植酸酶玉米」截止仍为 2027-01-05 CET。列表另有生物气、环境风险预测、机器人及细胞分辨率代谢组（截止 2026-12-07 23:59 CET，已过）等岗位，2026-12-07 修订后新增 Distributed and Composable Foundation Model Inference for Agentic AI（2027-01-31 23:59 CET），官方重点不在植物/作物或食品品质，未收录；奶牛青草岗已不在列表中",
     "o": "jobs",
     "s": "https://phd.tech.au.dk/for-applicants/apply-here"
   },
@@ -433,5 +433,15 @@
     "dd": "2027-01-17",
     "o": "cycle",
     "s": "https://www.foodtransitions2050.ac.nz/available-phd-positions"
+  },
+  "NDSU_CS": {
+    "n": "North Dakota State University Cereal Science 博士",
+    "u": "https://catalog.ndsu.edu/curriculum/graduate/cereal-science-doctorate/",
+    "l": "TOEFL iBT 71（2026-01-21 起新版 4）/ IELTS 6.0 / Duolingo 105（研究生院最低）",
+    "g": "3.0（研究生院最低，本科或最近完成的学位）",
+    "d": "国际生：秋季入学 5 月 1 日，春季入学 10 月 1 日；本国生秋季入学须在开课前至少一个月申请。仅在确定导师后录取；须有资助证明（多为导师课题经费的研究生助研）",
+    "dd": "2027-05-01",
+    "o": "cycle",
+    "s": "https://www.ndsu.edu/agriculture/plant-sciences/prospective-graduate-student-resources"
   }
 }
