@@ -443,5 +443,15 @@
     "dd": "2027-05-01",
     "o": "cycle",
     "s": "https://www.ndsu.edu/agriculture/plant-sciences/prospective-graduate-student-resources"
+  },
+  "UAF_NRE": {
+    "n": "University of Alaska Fairbanks Ph.D. Natural Resources and Sustainability（Department of Natural Resources and Environment）",
+    "u": "https://www.uaf.edu/nre/graduate/",
+    "l": "TOEFL 79 / IELTS 6.5 / PTE 55 / Duolingo 120（研究生，UAF 目录）",
+    "g": "3.0（本科累计及专业 GPA，研究生院一般要求）",
+    "d": "系建议截止：秋季入学国际生 3 月 1 日、美国公民 6 月 1 日；春季入学国际生 9 月 1 日、美国公民 10 月 15 日。资助取决于导师项目，宜尽早联系导师",
+    "dd": "2027-03-01",
+    "o": "cycle",
+    "s": "https://catalog.uaf.edu/getting-started/admission/"
   }
 }
