@@ -453,5 +453,15 @@
     "dd": "2027-03-01",
     "o": "cycle",
     "s": "https://catalog.uaf.edu/getting-started/admission/"
+  },
+  "MSU_PSPP": {
+    "n": "Montana State University Plant Sciences and Plant Pathology 博士（Plant Sciences）",
+    "u": "https://plantsciences.montana.edu/studentinfo/grad/",
+    "l": "TOEFL iBT 4.2（旧版 80）/ IELTS 6.5 / Duolingo 120；不接受 PTE（研究生院最低要求，部分院系更高）",
+    "g": "本科 GPA 3.00/4.00；有本科后课程者研究生 GPA 至少 3.00",
+    "d": "秋季入学：国际生 5 月 15 日，本国生 7 月 15 日；春季入学：国际生 10 月 1 日，本国生 12 月 1 日；夏季入学：国际生 2 月 1 日，本国生 4 月 1 日。须先取得导师同意指导",
+    "dd": "2027-05-15",
+    "o": "cycle",
+    "s": "https://www.montana.edu/gradschool/policy/admissions_intl.html"
   }
 }

@@ -12,7 +12,7 @@
     "p": "UMD",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://umdwheatgenomics.weebly.com/opportunities/",
     "ad": "https://umdwheatgenomics.weebly.com/opportunities/"
   },
@@ -29,7 +29,7 @@
     "p": "UMD",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://umdwheatgenomics.weebly.com/opportunities/",
     "ad": "https://umdwheatgenomics.weebly.com/opportunities/"
   },
@@ -46,7 +46,7 @@
     "p": "KSU_GRAD",
     "f": true,
     "a": "2026-11-10",
-    "v": "2026-12-01"
+    "v": "2026-12-29"
   },
   {
     "id": "us-li-yonghui",
@@ -91,7 +91,7 @@
     "p": "KSU_GFS",
     "f": true,
     "a": "2026-11-10",
-    "v": "2026-12-01"
+    "v": "2026-12-29"
   },
   {
     "id": "us-awika",
@@ -307,7 +307,7 @@
     "id": "us-ross",
     "n": "Andrew Ross",
     "t": "Professor",
-    "r": "谷物籽粒组分研究，小麦和大麦食品，发酵改善谷物食品营养",
+    "r": "谷物籽粒组分研究，小麦和大麦食品，发酵改善谷物食品营养；官方主页注明不再接收新研究生",
     "i": "Oregon State University",
     "d": "Crop and Soil Science",
     "c": "美国",
@@ -316,7 +316,8 @@
     "p": "OSU",
     "f": true,
     "a": "2026-11-10",
-    "v": "2026-12-01"
+    "v": "2026-12-29",
+    "x": "已截止"
   },
   {
     "id": "uk-griffiths",
@@ -440,7 +441,7 @@
     "p": "SWBIO",
     "f": true,
     "a": "2026-11-10",
-    "v": "2026-12-01"
+    "v": "2026-12-29"
   },
   {
     "id": "uk-hawkesford",
@@ -470,7 +471,7 @@
     "p": "SWBIO",
     "f": true,
     "a": "2026-11-10",
-    "v": "2026-12-01"
+    "v": "2026-12-29"
   },
   {
     "id": "uk-broadley",
@@ -1238,7 +1239,7 @@
     "p": "WUR",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://www.wur.nl/en/vacancy/phd-valorising-agricultural-crop-side-streams-consumer-foods",
     "ad": "https://www.wur.nl/en/vacancy/phd-valorising-agricultural-crop-side-streams-consumer-foods",
     "add": "2027-01-19"
@@ -1271,7 +1272,7 @@
     "p": "WUR",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://www.wur.nl/en/vacancy/phd-sustainable-protein-fractionation",
     "ad": "https://www.wur.nl/en/vacancy/phd-sustainable-protein-fractionation",
     "add": "2027-01-05"
@@ -1439,7 +1440,7 @@
     "p": "AU_TECH",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/engineering-high-phytase-maize-for-improved-mineral-bioavailability-through-gene-editing-and-protein-design",
     "ad": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/engineering-high-phytase-maize-for-improved-mineral-bioavailability-through-gene-editing-and-protein-design",
     "add": "2027-01-05"
@@ -1547,7 +1548,7 @@
     "p": "AU_TECH",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/bridging-human-perception-and-instrumental-flavour-analysis",
     "ad": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/bridging-human-perception-and-instrumental-flavour-analysis",
     "add": "2027-01-15"
@@ -2409,7 +2410,7 @@
     "p": "YBDTP",
     "f": true,
     "a": "2026-11-11",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://www.findaphd.com/phds/project/establishing-structure-function-relationships-and-economic-and-environmental-merits-of-arabinoxylan-materials-from-integrated-biorefineries/?p201735=",
     "ad": "https://www.findaphd.com/phds/project/establishing-structure-function-relationships-and-economic-and-environmental-merits-of-arabinoxylan-materials-from-integrated-biorefineries/?p201735=",
     "add": "2027-01-06"
@@ -2465,7 +2466,7 @@
     "p": "AU_TECH",
     "f": false,
     "a": "2026-11-15",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/valorizing-insect-frass-as-biobased-inputs-in-vegetable-production",
     "ad": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/valorizing-insect-frass-as-biobased-inputs-in-vegetable-production",
     "add": "2027-01-14"
@@ -2483,7 +2484,7 @@
     "p": "AU_TECH",
     "f": false,
     "a": "2026-11-15",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/new-paradigm-to-disentangle-hydrothermal-stresses-and-assess-regional-agricultural-vulnerability-to-drought-heatwave-events",
     "ad": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/new-paradigm-to-disentangle-hydrothermal-stresses-and-assess-regional-agricultural-vulnerability-to-drought-heatwave-events",
     "add": "2027-01-10"
@@ -2653,7 +2654,7 @@
     "p": "UNIL",
     "f": false,
     "a": "2026-11-17",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://career5.successfactors.eu/career?company=universitdP&career_job_req_id=23021&career_ns=job_listing",
     "ad": "https://career5.successfactors.eu/career?company=universitdP&career_job_req_id=23021&career_ns=job_listing"
   },
@@ -2689,7 +2690,7 @@
     "p": "YBDTP",
     "f": false,
     "a": "2026-11-18",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://www.yorkshirebiosciencedtp.ac.uk/apply/",
     "ad": "https://www.findaphd.com/phds/project/plant-protein-dietary-fibre-composites-how-amaranth-cell-wall-architecture-controls-protein-digestion-and-nutritional-functionality/?p201504=",
     "add": "2027-01-06"
@@ -2726,7 +2727,7 @@
     "p": "TERRA_MED",
     "f": false,
     "a": "2026-11-23",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://terra-med.euroregio.eu/how-to-apply",
     "ad": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UM1_BALLINI-PHIM_TERRA-MED-OPTIBIO-PHIM-ITAP.pdf",
     "add": "2026-12-31"
@@ -2744,7 +2745,7 @@
     "p": "KU",
     "f": false,
     "a": "2026-11-23",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://workindenmark.jobnet.dk/find-job/f1a9412e-8643-42e1-a572-9ff21d459465",
     "ad": "https://workindenmark.jobnet.dk/find-job/f1a9412e-8643-42e1-a572-9ff21d459465",
     "add": "2027-01-31"
@@ -2800,7 +2801,7 @@
     "p": "SLU",
     "f": false,
     "a": "2026-11-26",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-biologi2/",
     "ad": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-biologi2/",
     "add": "2027-01-04"
@@ -2922,7 +2923,7 @@
     "p": "READING",
     "f": true,
     "a": "2026-12-01",
-    "v": "2026-12-01"
+    "v": "2026-12-29"
   },
   {
     "id": "uk-king-ian",
@@ -2967,7 +2968,7 @@
     "p": "YBDTP",
     "f": false,
     "a": "2026-12-03",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://www.yorkshirebiosciencedtp.ac.uk/apply/",
     "ad": "https://www.findaphd.com/phds/project/magic-crops-from-genomic-discovery-to-climate-resilience-developing-nutritious-amaranth-for-the-uk/?p200781=",
     "add": "2027-01-06"
@@ -3004,7 +3005,7 @@
     "p": "FT2050",
     "f": false,
     "a": "2026-12-06",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://www.foodtransitions2050.ac.nz/available-phd-positions",
     "ad": "https://www.foodtransitions2050.ac.nz/available-phd-positions",
     "add": "2027-01-17"
@@ -3022,7 +3023,7 @@
     "p": "UCD_GGHA",
     "f": true,
     "a": "2026-12-07",
-    "v": "2026-12-07",
+    "v": "2026-12-29",
     "s": "https://psfaculty.plantsciences.ucdavis.edu/plantsciences_faculty/beckles/"
   },
   {
@@ -3054,7 +3055,7 @@
     "p": "NDSU_CS",
     "f": true,
     "a": "2026-12-08",
-    "v": "2026-12-08",
+    "v": "2026-12-29",
     "s": "https://www.ndsu.edu/labs/wheat_quality/research_program"
   },
   {
@@ -3070,7 +3071,7 @@
     "p": "WUR",
     "f": false,
     "a": "2026-12-13",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://www.wur.nl/en/vacancy/phd-fungal-transformation-oilseed-press-cakes-consumer-foods",
     "ad": "https://www.wur.nl/en/vacancy/phd-fungal-transformation-oilseed-press-cakes-consumer-foods",
     "add": "2027-01-19"
@@ -3104,7 +3105,7 @@
     "p": "SLU",
     "f": false,
     "a": "2026-12-20",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://web103.reachmee.com/ext/I017/1114/job?site=7&lang=UK&validator=87e4b706891e51f731ed44be28da8352&job_id=16345",
     "ad": "https://web103.reachmee.com/ext/I017/1114/job?site=7&lang=UK&validator=87e4b706891e51f731ed44be28da8352&job_id=16345",
     "add": "2027-01-04"
@@ -3122,9 +3123,39 @@
     "p": "LUND",
     "f": false,
     "a": "2026-12-20",
-    "v": "2026-12-28",
+    "v": "2026-12-29",
     "s": "https://lu.varbi.com/en/what:job/jobID:999230/",
     "ad": "https://lu.varbi.com/en/what:job/jobID:999230/",
     "add": "2027-01-10"
+  },
+  {
+    "id": "us-giroux",
+    "n": "Mike Giroux",
+    "t": "Professor",
+    "r": "小麦遗传与谷物化学：小粒谷物品质，小麦产量与品质的遗传和生理基础，种子淀粉合成基因，硬粒小麦抗性淀粉、膳食纤维与意大利面品质；亦为蒙大拿州立大学谷物质量实验室主任之一",
+    "i": "Montana State University",
+    "d": "Plant Sciences & Plant Pathology",
+    "c": "美国",
+    "k": "PC",
+    "h": "https://plantsciences.montana.edu/directory/faculty/1524119/michael-giroux",
+    "p": "MSU_PSPP",
+    "f": true,
+    "a": "2026-12-29",
+    "v": "2026-12-29"
+  },
+  {
+    "id": "us-walia",
+    "n": "Harkamal Walia",
+    "t": "Professor, Daugherty Water for Food Global Institute Faculty Fellow, Heuermann Chair of Agronomy",
+    "r": "小麦、玉米、水稻等谷物对干旱、高温、盐胁迫的生理与分子响应；小麦干旱下根系的遗传与生理研究，以及谷物早期种子发育与种子大小",
+    "i": "University of Nebraska-Lincoln",
+    "d": "Department of Agronomy and Horticulture",
+    "c": "美国",
+    "k": "PC",
+    "h": "https://agronomy.unl.edu/walia/",
+    "p": "UNL",
+    "f": false,
+    "a": "2026-12-29",
+    "v": "2026-12-29"
   }
 ]
