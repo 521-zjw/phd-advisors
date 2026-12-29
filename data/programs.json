@@ -463,5 +463,52 @@
     "dd": "2027-05-15",
     "o": "cycle",
     "s": "https://www.montana.edu/gradschool/policy/admissions_intl.html"
+  },
+  "FBS": {
+    "n": "FoodBioSystems DTP 博士（2027 年入学）",
+    "u": "https://ourresearch.reading.ac.uk/foodbiosystems/for-phd-students-2/",
+    "l": "须达到接收院校的英语要求（具体分数未明确）",
+    "g": "相关学科本科 upper 2nd class（或同等学历）；本科为 lower class 但硕士达 merit 者亦可考虑；GPA 未明确",
+    "d": "2027 年入学：2027-01-25 10:00 GMT；资助含生活津贴，国际生学费差额由部分合作院校（含 Aberystwyth）承担",
+    "dd": "2027-01-25",
+    "o": "cycle",
+    "s": "https://ourresearch.reading.ac.uk/foodbiosystems/files/2026/12/FBSDTP-2027-Entry-Applicant-Guidance-V1.1.pdf"
+  },
+  "UIDAHO_PLSC": {
+    "n": "University of Idaho Plant Science 博士",
+    "u": "https://www.uidaho.edu/academics/degree-finder/plant-science-phd",
+    "l": "TOEFL 4.5 / IELTS 6.5 / Duolingo 115 / PTE-A 58",
+    "g": "3.0（GPA 较低但有相关经历或研究生课程者，经项目批准仍可考虑）；须提交 GRE",
+    "d": "学校通用日期：秋季入学优先提交 1 月 15 日；国际生秋季 4 月 15 日、春季 10 月 1 日；本国生秋季 7 月 30 日。项目页面未另列具体日期",
+    "dd": "2027-04-15",
+    "o": "cycle",
+    "s": "https://www.uidaho.edu/graduate-studies/admissions/application-and-deadlines"
+  },
+  "UQ_PHD": {
+    "n": "University of Queensland 博士（PhD）",
+    "u": "https://study.uq.edu.au/admissions/phd-mphil-professional-doctorate",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "先提交意向申请（EOI），获导师支持后再正式申请；有截止日期的奖学金或课题按其公告办理，其余依入学季度设定正式申请日期",
+    "o": "jobs",
+    "s": "https://study.uq.edu.au/admissions/phd-mphil-professional-doctorate/application-dates"
+  },
+  "JLU_F09": {
+    "n": "Justus Liebig University Giessen Faculty 09 博士",
+    "u": "https://www.uni-giessen.de/en/faculties/f09/research/doctoral-degree",
+    "l": "未明确（博士论文可用德语或英语撰写）",
+    "g": "通常须有相关学科硕士或同等学历；GPA 未明确",
+    "d": "未公布固定截止日期；先联系导师，开始博士研究时提交入学申请",
+    "o": "rolling",
+    "s": "https://www.uni-giessen.de/en/faculties/f09/research/doctoral-degree"
+  },
+  "READING_FOOD": {
+    "n": "University of Reading Department of Food and Nutritional Sciences 博士",
+    "u": "https://www.reading.ac.uk/food/phd/how-to-apply-for-a-phd",
+    "l": "非英国申请者须证明英语读写与口语能力（具体分数未明确）",
+    "g": "相关学科本科至少 2:1（或同等学历），或硕士学位；GPA 未明确",
+    "d": "未公布固定截止日期；多数学生 9 月入学，也可在学年中其他时间开始。可申请已公布课题或与导师共同拟定研究计划",
+    "o": "rolling",
+    "s": "https://www.reading.ac.uk/food/phd"
   }
 }
