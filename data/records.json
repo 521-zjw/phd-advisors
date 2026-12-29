@@ -12,7 +12,7 @@
     "p": "UMD",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://umdwheatgenomics.weebly.com/opportunities/",
     "ad": "https://umdwheatgenomics.weebly.com/opportunities/"
   },
@@ -29,7 +29,7 @@
     "p": "UMD",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://umdwheatgenomics.weebly.com/opportunities/",
     "ad": "https://umdwheatgenomics.weebly.com/opportunities/"
   },
@@ -61,7 +61,7 @@
     "p": "KSU_GFS",
     "f": true,
     "a": "2026-11-10",
-    "v": "2026-12-01"
+    "v": "2026-12-30"
   },
   {
     "id": "us-shi",
@@ -217,16 +217,16 @@
     "id": "us-fritz",
     "n": "Allan Fritz",
     "t": "Professor",
-    "r": "小麦育种",
+    "r": "小麦育种；官方主页将提高面包与面条制作品质列为硬冬小麦育种目标之一",
     "i": "Kansas State University",
     "d": "Agronomy",
     "c": "美国",
     "k": "C",
     "h": "https://www.agronomy.k-state.edu/about/people/faculty/fritz-allan/",
     "p": "KSU_GRAD",
-    "f": false,
+    "f": true,
     "a": "2026-11-10",
-    "v": "2026-11-10"
+    "v": "2026-12-30"
   },
   {
     "id": "us-ibrahim",
@@ -491,7 +491,7 @@
   {
     "id": "uk-wilde",
     "n": "Pete Wilde",
-    "t": "Professor",
+    "t": "Emeritus Fellow",
     "r": "食品结构、界面与消化",
     "i": "Quadram Institute",
     "d": "Food, Microbiome and Health",
@@ -501,7 +501,7 @@
     "p": "NRP_QI",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-11-10"
+    "v": "2026-12-30"
   },
   {
     "id": "uk-edwards",
@@ -606,7 +606,7 @@
     "p": "HOH",
     "f": true,
     "a": "2026-11-10",
-    "v": "2026-12-01"
+    "v": "2026-12-30"
   },
   {
     "id": "de-scherf",
@@ -1239,7 +1239,7 @@
     "p": "WUR",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://www.wur.nl/en/vacancy/phd-valorising-agricultural-crop-side-streams-consumer-foods",
     "ad": "https://www.wur.nl/en/vacancy/phd-valorising-agricultural-crop-side-streams-consumer-foods",
     "add": "2027-01-19"
@@ -1272,7 +1272,7 @@
     "p": "WUR",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://www.wur.nl/en/vacancy/phd-sustainable-protein-fractionation",
     "ad": "https://www.wur.nl/en/vacancy/phd-sustainable-protein-fractionation",
     "add": "2027-01-05"
@@ -1440,7 +1440,7 @@
     "p": "AU_TECH",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/engineering-high-phytase-maize-for-improved-mineral-bioavailability-through-gene-editing-and-protein-design",
     "ad": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/engineering-high-phytase-maize-for-improved-mineral-bioavailability-through-gene-editing-and-protein-design",
     "add": "2027-01-05"
@@ -1548,7 +1548,7 @@
     "p": "AU_TECH",
     "f": false,
     "a": "2026-11-10",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/bridging-human-perception-and-instrumental-flavour-analysis",
     "ad": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/bridging-human-perception-and-instrumental-flavour-analysis",
     "add": "2027-01-15"
@@ -1722,16 +1722,17 @@
     "id": "se-rahmatov",
     "n": "Mahbubjon Rahmatov",
     "t": "Researcher",
-    "r": "小麦遗传与抗病育种",
+    "r": "小麦遗传与抗病育种；主持 SLU 古老小麦（含斯佩尔特小麦）与小麦—野生近缘种（含 Thinopyrum）渗入系项目，研究烘焙品质并开发品质性状选择标记",
     "i": "Swedish University of Agricultural Sciences (SLU)",
     "d": "Plant Breeding",
     "c": "瑞典",
     "k": "C",
     "h": "https://research.slu.se/en/persons/mahbubjon-rahmatov/",
     "p": "SLU",
-    "f": false,
+    "f": true,
     "a": "2026-11-10",
-    "v": "2026-11-10"
+    "v": "2026-12-30",
+    "s": "https://www.slu.se/en/research/research-catalogue/projekt/g/searchin-unique-qualities-from-old-and-alien-cereals/"
   },
   {
     "id": "se-mandersson",
@@ -2410,7 +2411,7 @@
     "p": "YBDTP",
     "f": true,
     "a": "2026-11-11",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://www.findaphd.com/phds/project/establishing-structure-function-relationships-and-economic-and-environmental-merits-of-arabinoxylan-materials-from-integrated-biorefineries/?p201735=",
     "ad": "https://www.findaphd.com/phds/project/establishing-structure-function-relationships-and-economic-and-environmental-merits-of-arabinoxylan-materials-from-integrated-biorefineries/?p201735=",
     "add": "2027-01-06"
@@ -2466,7 +2467,7 @@
     "p": "AU_TECH",
     "f": false,
     "a": "2026-11-15",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/valorizing-insect-frass-as-biobased-inputs-in-vegetable-production",
     "ad": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/valorizing-insect-frass-as-biobased-inputs-in-vegetable-production",
     "add": "2027-01-14"
@@ -2484,7 +2485,7 @@
     "p": "AU_TECH",
     "f": false,
     "a": "2026-11-15",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/new-paradigm-to-disentangle-hydrothermal-stresses-and-assess-regional-agricultural-vulnerability-to-drought-heatwave-events",
     "ad": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/new-paradigm-to-disentangle-hydrothermal-stresses-and-assess-regional-agricultural-vulnerability-to-drought-heatwave-events",
     "add": "2027-01-10"
@@ -2654,7 +2655,7 @@
     "p": "UNIL",
     "f": false,
     "a": "2026-11-17",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://career5.successfactors.eu/career?company=universitdP&career_job_req_id=23021&career_ns=job_listing",
     "ad": "https://career5.successfactors.eu/career?company=universitdP&career_job_req_id=23021&career_ns=job_listing"
   },
@@ -2690,7 +2691,7 @@
     "p": "YBDTP",
     "f": false,
     "a": "2026-11-18",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://www.yorkshirebiosciencedtp.ac.uk/apply/",
     "ad": "https://www.findaphd.com/phds/project/plant-protein-dietary-fibre-composites-how-amaranth-cell-wall-architecture-controls-protein-digestion-and-nutritional-functionality/?p201504=",
     "add": "2027-01-06"
@@ -2727,7 +2728,7 @@
     "p": "TERRA_MED",
     "f": false,
     "a": "2026-11-23",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://terra-med.euroregio.eu/how-to-apply",
     "ad": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UM1_BALLINI-PHIM_TERRA-MED-OPTIBIO-PHIM-ITAP.pdf",
     "add": "2026-12-31"
@@ -2745,7 +2746,7 @@
     "p": "KU",
     "f": false,
     "a": "2026-11-23",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://workindenmark.jobnet.dk/find-job/f1a9412e-8643-42e1-a572-9ff21d459465",
     "ad": "https://workindenmark.jobnet.dk/find-job/f1a9412e-8643-42e1-a572-9ff21d459465",
     "add": "2027-01-31"
@@ -2801,7 +2802,7 @@
     "p": "SLU",
     "f": false,
     "a": "2026-11-26",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-biologi2/",
     "ad": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-biologi2/",
     "add": "2027-01-04"
@@ -2968,7 +2969,7 @@
     "p": "YBDTP",
     "f": false,
     "a": "2026-12-03",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://www.yorkshirebiosciencedtp.ac.uk/apply/",
     "ad": "https://www.findaphd.com/phds/project/magic-crops-from-genomic-discovery-to-climate-resilience-developing-nutritious-amaranth-for-the-uk/?p200781=",
     "add": "2027-01-06"
@@ -3005,7 +3006,7 @@
     "p": "FT2050",
     "f": false,
     "a": "2026-12-06",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://www.foodtransitions2050.ac.nz/available-phd-positions",
     "ad": "https://www.foodtransitions2050.ac.nz/available-phd-positions",
     "add": "2027-01-17"
@@ -3071,7 +3072,7 @@
     "p": "WUR",
     "f": false,
     "a": "2026-12-13",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://www.wur.nl/en/vacancy/phd-fungal-transformation-oilseed-press-cakes-consumer-foods",
     "ad": "https://www.wur.nl/en/vacancy/phd-fungal-transformation-oilseed-press-cakes-consumer-foods",
     "add": "2027-01-19"
@@ -3105,7 +3106,7 @@
     "p": "SLU",
     "f": false,
     "a": "2026-12-20",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://web103.reachmee.com/ext/I017/1114/job?site=7&lang=UK&validator=87e4b706891e51f731ed44be28da8352&job_id=16345",
     "ad": "https://web103.reachmee.com/ext/I017/1114/job?site=7&lang=UK&validator=87e4b706891e51f731ed44be28da8352&job_id=16345",
     "add": "2027-01-04"
@@ -3123,7 +3124,7 @@
     "p": "LUND",
     "f": false,
     "a": "2026-12-20",
-    "v": "2026-12-29",
+    "v": "2026-12-30",
     "s": "https://lu.varbi.com/en/what:job/jobID:999230/",
     "ad": "https://lu.varbi.com/en/what:job/jobID:999230/",
     "add": "2027-01-10"
@@ -3157,5 +3158,143 @@
     "f": false,
     "a": "2026-12-29",
     "v": "2026-12-29"
+  },
+  {
+    "id": "uk-phillips",
+    "n": "Dylan Phillips",
+    "t": "Lecturer",
+    "r": "主要农作物减数分裂 DNA 修复途径、作物基因组编辑与转化；在招 FoodBioSystems 博士课题研究土壤盐胁迫下大麦根系可塑性与根系脂质变化",
+    "i": "Aberystwyth University",
+    "d": "Department of Life Sciences（IBERS）",
+    "c": "英国",
+    "k": "PC",
+    "h": "https://aber.ac.uk/en/ibers/staff-profiles/listing/profile/dwp",
+    "p": "FBS",
+    "f": false,
+    "a": "2026-12-30",
+    "v": "2026-12-30",
+    "s": "https://ourresearch.reading.ac.uk/foodbiosystems/files/2026/12/FBS2027-64-Phillips-al-ad.pdf",
+    "ad": "https://ourresearch.reading.ac.uk/foodbiosystems/files/2026/12/FBS2027-64-Phillips-al-ad.pdf",
+    "add": "2027-01-25"
+  },
+  {
+    "id": "uk-frazier",
+    "n": "Richard Frazier",
+    "t": "Professor; Head of School",
+    "r": "用生物物理化学方法研究食品中植物蛋白的功能；小麦 puroindolines 与胚乳质地的相互作用（关系制粉品质），以及小麦蛋白与谷物化学",
+    "i": "University of Reading",
+    "d": "Department of Food and Nutritional Sciences",
+    "c": "英国",
+    "k": "F",
+    "h": "https://www.reading.ac.uk/food/our-staff/richard-frazier",
+    "p": "READING_FOOD",
+    "f": true,
+    "a": "2026-12-30",
+    "v": "2026-12-30"
+  },
+  {
+    "id": "us-chen-jianli",
+    "n": "Jianli Chen",
+    "t": "Professor in Wheat Breeding and Genetics",
+    "r": "小麦育种与遗传、基因组学、抗病虫性、小麦细胞遗传学与野生杂交、小麦终端品质及双单倍体育种",
+    "i": "University of Idaho",
+    "d": "Department of Plant Sciences",
+    "c": "美国",
+    "k": "C",
+    "h": "https://www.uidaho.edu/people/jchen",
+    "p": "UIDAHO_PLSC",
+    "f": false,
+    "a": "2026-12-30",
+    "v": "2026-12-30"
+  },
+  {
+    "id": "au-hickey",
+    "n": "Lee Hickey",
+    "t": "Professor",
+    "r": "植物育种与作物遗传：小麦等谷物、豆类及其他作物的快速育种、基因组预测、AI 与基因组编辑；官方页注明可指导学生，现指导 18 名博士生",
+    "i": "The University of Queensland",
+    "d": "Queensland Alliance for Agriculture and Food Innovation",
+    "c": "澳大利亚",
+    "k": "PC",
+    "h": "https://about.uq.edu.au/experts/1694",
+    "p": "UQ_PHD",
+    "f": false,
+    "a": "2026-12-30",
+    "v": "2026-12-30"
+  },
+  {
+    "id": "de-snowdon",
+    "n": "Rod Snowdon",
+    "t": "Professor for Plant Breeding, Head of Department",
+    "r": "油菜、高粱、蚕豆、小麦和大麦的育种、遗传与基因组学；复杂性状解析与多组学性状预测",
+    "i": "Justus Liebig University Giessen",
+    "d": "Department of Plant Breeding",
+    "c": "德国",
+    "k": "PC",
+    "h": "https://www.uni-giessen.de/de/fbz/fb09/institute/plantbreeding/ipz/staff/snowdon-r",
+    "p": "JLU_F09",
+    "f": false,
+    "a": "2026-12-30",
+    "v": "2026-12-30"
+  },
+  {
+    "id": "se-gutierrez",
+    "n": "Lucia Gutierrez",
+    "t": "Professor of Crop Breeding and Crop Diversity",
+    "r": "作物育种与作物多样性的数量遗传学；利用组学与大数据模型研究大麦、冬小麦等作物应对环境胁迫的能力",
+    "i": "Swedish University of Agricultural Sciences (SLU)",
+    "d": "Department of Plant Breeding",
+    "c": "瑞典",
+    "k": "PC",
+    "h": "https://www.slu.se/en/about-slu/academic-ceremonies/professors-previous-years/2026/lucia-gutierrez/",
+    "p": "SLU",
+    "f": false,
+    "a": "2026-12-30",
+    "v": "2026-12-30"
+  },
+  {
+    "id": "us-rao",
+    "n": "Jiajia Rao",
+    "t": "Associate Professor - Cereal & Food Science",
+    "r": "食品生物聚合物与配料：利用谷物、豆类和油料作物及其副产物，改善植物蛋白功能并开发生物活性成分递送体系",
+    "i": "North Dakota State University",
+    "d": "Department of Plant Sciences",
+    "c": "美国",
+    "k": "F",
+    "h": "https://www.ndsu.edu/agriculture/ag-home/directory/jiajia-rao",
+    "p": "NDSU_CS",
+    "f": false,
+    "a": "2026-12-30",
+    "v": "2026-12-30"
+  },
+  {
+    "id": "ch-mathys",
+    "n": "Alexander Mathys",
+    "t": "Professor",
+    "r": "可持续食品加工：从食物价值链评估机械、生物技术、热与非热加工，开发高质量食品并探索微藻等新原料",
+    "i": "ETH Zurich",
+    "d": "Institute of Food, Nutrition and Health",
+    "c": "瑞士",
+    "k": "F",
+    "h": "https://ifnh.ethz.ch/research/sustainable-food-processing.html",
+    "p": "ETH",
+    "f": false,
+    "a": "2026-12-30",
+    "v": "2026-12-30"
+  },
+  {
+    "id": "dk-andersen-mogens",
+    "n": "Mogens Larsen Andersen",
+    "t": "Professor",
+    "r": "结构性食品科学：食品分子与胶体体系、加工和储存中的食品结构与品质，以及食品氧化稳定性",
+    "i": "University of Copenhagen",
+    "d": "Department of Food Science",
+    "c": "丹麦",
+    "k": "F",
+    "h": "https://www.ku.dk/food/en/research/structural-food-science",
+    "p": "KU",
+    "f": false,
+    "a": "2026-12-30",
+    "v": "2026-12-30"
   }
 ]
