@@ -248,5 +248,10 @@
     "date": "2026-12-30",
     "title": "补录 Bruce Hamaker：新增 1 位高匹配导师",
     "detail": "按 2026-12-30 要求，在已含 Girish Ganjyal 的 PR 分支上补录 Junwei Zhang 点名、但网站尚未收录的 Purdue University 导师 Bruce Hamaker。基线为本分支 361 条记录、92 个项目、49 条日志。未删除既有记录、项目键或日志，未改既有 id、首次收录日期 a、项目键或旧日志。新增 us-hamaker：学院官方人员页职称为 Distinguished Professor of Food Science/Roy L. Whistler Chair，并写明其为 Whistler Center for Carbohydrate Research 主任，院系为 Food Science。主要研究方向为碳水化合物与健康、谷物淀粉与蛋白结构-功能关系、谷物化学与加工。官方页把谷物淀粉与蛋白结构-功能关系列为主要研究方向，符合小麦淀粉与谷物品质相关的高匹配标准，故标高匹配。复用既有项目键 PURDUE_FS，该键已用于 Senay Simsek。官方页未列出该导师的在招博士岗位或单独截止日期，故未写 ad、add 或 x。未编造邮箱、截止日期或在招空缺。Girish Ganjyal 记录保留。"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "补录小麦品质相关导师：新增 9 位（含 8 位高匹配）与 5 个项目，Robert Graybosch 标为已退休",
+    "detail": "按 2026-12-30 要求，在 PR #37 合并后的 main 上补录尚未入库的小麦相关导师。基线为 362 条记录、92 个项目、50 条日志，已含 Girish Ganjyal、Bruce Hamaker 与项目键 WSU_SFS。未删除既有记录、项目键或日志，未改既有 id、首次收录日期 a、项目键或旧日志。新增记录首次收录日期与核实日期均为 2026-12-30。新增高匹配 8 位：es-guzman（Carlos Guzmán García，科尔多瓦大学遗传系；遗传系名单职称为 Profesor Permanente Laboral，大学新闻写明其审核 GLU-B1 麦谷蛋白等位基因并领导 Hardiwheat）、es-alvarez（Juan Bautista Álvarez Cabello，科尔多瓦大学；职称为 Catedrático de Universidad，简历写明谷物质量遗传改良）、it-masci（Stefania Masci，图西亚大学；官方页写明小麦工艺品质的遗传、分子与生化基础）、it-sestili（Francesco Sestili，图西亚大学；官方页写明小麦淀粉组成与工艺、营养品质）、at-grausgruber（Heinrich Grausgruber，BOKU；官方研究重点包括 end-use quality）、hu-rakszegi（Marianna Rakszegi，HUN-REN ATK；官方页写明 cereal chemistry, quality-oriented wheat breeding）、ca-brar（Gurcharn Singh Brar，阿尔伯塔大学；官方职称为 Assistant Professor，实验室页把适宜终端用途品质列为育种目标）、us-graybosch（Robert Graybosch，内布拉斯加大学林肯分校；官方职称为 Professor Emeritus，研究重点包括改良终端用途品质的冬小麦种质与籽粒品质性状，已标为已退休）。新增非高匹配 1 位：se-vilaplana（Francisco Javier Vilaplana Domingo，KTH；官方重点是细胞壁与储能多糖结构，未把小麦面筋或烘焙品质写成当前重点）。新增项目键：UCO_PHD、UNITUS_SPVA、HUNREN_ATK、UALBERTA_AFNS、KTH_PHD。Grausgruber 复用 BOKU，Graybosch 复用 UNL。Guzmán 的 ucoCRIS 页仍写 Ramón y Cajal，职称按遗传系当前教师名单写入。Masci 英文人员页与 doktori.hu 的 Rakszegi 页本次返回 403，未绕过访问限制，分别改用图西亚大学意大利文官方人员页和 HUN-REN ATK 官方人员页核验。未编造邮箱、截止日期或在招空缺。页面静态文案中的国家数改为与当前记录一致。"
   }
 ]

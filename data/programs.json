@@ -866,5 +866,53 @@
     "d": "优先截止：秋季 1 月 10 日，春季 7 月 1 日。材料须在这些日期前齐全，以便录取和/或助研考虑。官方页只写月日，未写年份。须有院系教师同意担任导师，并有确定的资助来源",
     "o": "cycle",
     "s": "https://gradschool.wsu.edu/international-requirements/"
+  },
+  "UCO_PHD": {
+    "n": "Universidad de Córdoba 博士入学",
+    "u": "https://www.uco.es/estudios/idep/solicitudes-admision",
+    "l": "未明确",
+    "g": "一般须持有官方硕士及学士或同等学历，合计至少 300 ECTS；GPA 未明确",
+    "d": "2026/2027 学年：第一阶段 2026-09-01 至 2026-10-06（已过）；第二阶段 2027-01-12 至 2027-01-19。须提交导师接收函。第二阶段不提供已在第一阶段招满的项目名额",
+    "dd": "2027-01-19",
+    "o": "cycle",
+    "s": "https://www.uco.es/estudios/doctorado/faqs/"
+  },
+  "UNITUS_SPVA": {
+    "n": "University of Tuscia PhD in Plant and Animal Sciences",
+    "u": "https://www.unitus.it/en/post-graduation/phd-opportunities/phd-admission/bandi-ciclo-xlii/",
+    "l": "面试包含英语能力考查，通过阅读并翻译科技文本段落；具体分数未明确",
+    "g": "须持有意大利硕士学位或同等外国学位；GPA 未明确",
+    "d": "第 42 周期申请截止 2026-08-18 14:00（CEST），已过。下一周期截止日期未公布",
+    "dd": "2026-08-18",
+    "o": "cycle",
+    "s": "https://www.unitus.it/wp-content/uploads/2026/07/5.-RM_Scheda_PhD-SPVA_42_cycle_EN.pdf"
+  },
+  "HUNREN_ATK": {
+    "n": "HUN-REN Centre for Agricultural Research 博士（学位须在合作大学注册，常见为 MATE）",
+    "u": "https://en.uni-mate.hu/application-for-doctoral-study",
+    "l": "MATE 博士申请页：英语 B2（TOEFL iBT 61 / IELTS 6.0，或不接受 Duolingo）。植物与园艺科学博士项目页另写 IELTS 6+ 或 TOEFL 79+",
+    "g": "须持有硕士学位；MATE 博士规章写硕士成绩至少为 good。GPA 未明确",
+    "d": "HUN-REN ATK 本身不单独授予博士学位。MATE 博士申请截止：秋季学期 5 月 31 日，春季学期 12 月 10 日。植物与园艺科学博士项目页列出 2027/28 学年申请截止 2027-05-31 23:59（中欧时间）。须先确定导师与课题",
+    "dd": "2027-05-31",
+    "o": "cycle",
+    "s": "https://apply.uni-mate.hu/courses/course/92-phd-doctoral-program-plant-and-horticulture-sciences-godollo"
+  },
+  "UALBERTA_AFNS": {
+    "n": "University of Alberta Agricultural, Food, and Nutritional Science PhD",
+    "u": "https://www.ualberta.ca/en/agriculture-life-environment-sciences/programs/graduate-programs/prospective-students/agricultural-food-and-nutritional-science/afns-admission-process/index.html",
+    "l": "研究生院最低：TOEFL iBT 2026-01-21 前总分 90 且单项不低于 21；此后新版总分 4.5 且各 band 不低于 4.5。IELTS Academic 6.5（各 band 不低于 6.0）。院系页写须满足英语要求，未另列更高分数",
+    "g": "博士最低：硕士 GPA 3.3/4.0（按最后 60 学分或最近两年课程计算）；优秀本科毕业生可直博",
+    "d": "秋季（9 月）5 月 15 日；冬季（1 月）7 月 31 日；春季（5 月）12 月 1 日；夏季（7 月）3 月 15 日。官方页只写月日，未写年份。须先获得教师同意指导",
+    "o": "cycle",
+    "s": "https://www.ualberta.ca/en/graduate-programs/doctor-of-philosophy-agricultural-food-and-nutritional-science.html"
+  },
+  "KTH_PHD": {
+    "n": "KTH Royal Institute of Technology 博士岗位",
+    "u": "https://www.kth.se/en/studies/phd/become-a-phd-student/how-to-apply-1.520089",
+    "l": "英语须达到瑞典高中 English 6 同等水平；具体岗位可另有要求",
+    "g": "须完成至少 240 学分（其中至少 60 学分硕士层次）、硕士学位或同等学力；GPA 未明确",
+    "d": "岗位制；博士岗位每年公布九次（2、3、4、5、6、9、10、11、12 月）。录取后受雇为博士生",
+    "o": "jobs",
+    "s": "https://www.kth.se/en/studies/phd/become-a-phd-student/entry-requirements-for-doctoral-studies-1.520175"
   }
 }
