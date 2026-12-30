@@ -284,5 +284,10 @@
     "date": "2026-12-30",
     "title": "将 Thomas Becker 标为高匹配",
     "detail": "按 2026-12-30 要求，在 main 上将 Technical University of Munich 的 Thomas Becker（de-becker，Professor of Brewing and Beverage Technology）由 f=false 改为 f=true。基线为 main 上 654 条记录、151 个项目、56 条日志，已含 PR #42。Katharina Scherf（de-scherf）与 Mario Jekle（de-jekle）原本已是高匹配，本次只确认其 f 仍为 true，未改这两条记录。未改 Becker 的其他字段，未增删记录，未改既有 id、首次收录日期 a、项目键或旧日志。"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "按电子表格补录未入库导师：新增 855 位",
+    "detail": "按 2026-12-30 要求，把 Junwei Zhang 电子表格中尚未入库的人员追加进库。基线为 main 上 654 条记录、151 个项目、57 条日志。待加入名单 856 人，对照姓名变体、昵称、中间名缩写、重音和连字符后，已在库人员未重复追加。未加入 Leonhard Maria Vidal、Hans Ewigmann、Clemens Schuster、Thekla Alpers；Mariana Schuster 与 Clemens Schuster 不是同一人。未加入无个人姓名的团队行，也未再次加入已在库的 Paul Boulos Chalhoub。本次追加 855 位，其中高匹配 61 位；高匹配仅在研究方向为小麦贮藏蛋白、面筋、烘焙、小麦品质或密切相关的谷物蛋白工作时标记。新增项目键 139 个，仅用于原先没有项目键的机构；新项目的语言、GPA 与截止日期未编造，分别记为未明确、未明确、未公布。首次收录日期与核实日期均为 2026-12-30。未删除既有记录、项目键或日志，未改既有 id、首次收录日期、项目键或旧日志。未能加入：Andreas Stolle（Friedrich Schiller University Jena；电子表格无主页，且未能核到与该校对应的官方人员页）。"
   }
 ]

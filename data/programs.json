@@ -1403,5 +1403,1256 @@
     "d": "未公布固定截止日期；须先获得教授书面同意担任论文导师，并获学院同意课题",
     "o": "rolling",
     "s": "https://www.unine.ch/admission/registration-and-conditions/"
+  },
+  "TECHNISCHE_UNIVERSITAT_BERLIN": {
+    "n": "Technische Universität Berlin 博士",
+    "u": "https://www.tu.berlin/en/lvt/about",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.tu.berlin/en/lvt/about"
+  },
+  "UNIVERSITY_OF_FLORIDA": {
+    "n": "University of Florida 博士",
+    "u": "https://programs.ifas.ufl.edu/plant-breeding/small-grains/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://programs.ifas.ufl.edu/plant-breeding/small-grains/"
+  },
+  "FRIEDRICH_ALEXANDER_UNIVERSITAT_ERLANGEN": {
+    "n": "Friedrich-Alexander-Universität Erlangen-Nürnberg 博士",
+    "u": "https://www.biochemie.nat.fau.de/person/uwe-sonnewald/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.biochemie.nat.fau.de/person/uwe-sonnewald/"
+  },
+  "HEINRICH_HEINE_UNIVERSITY_DUSSELDORF": {
+    "n": "Heinrich Heine University Düsseldorf 博士",
+    "u": "https://www.pflanzengenetik.hhu.de/unser-team",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.pflanzengenetik.hhu.de/unser-team"
+  },
+  "KARLSRUHE_INSTITUTE_OF_TECHNOLOGY": {
+    "n": "Karlsruhe Institute of Technology 博士",
+    "u": "https://ffc.iab.kit.edu/index.php",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://ffc.iab.kit.edu/index.php"
+  },
+  "TECHNISCHE_UNIVERSITAT_DRESDEN": {
+    "n": "Technische Universität Dresden 博士",
+    "u": "https://tu-dresden.de/mn/chemie/lc/lc1/die-professur/mitarbeiter-der-professur-fuer-lebensmittelchemie",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://tu-dresden.de/mn/chemie/lc/lc1/die-professur/mitarbeiter-der-professur-fuer-lebensmittelchemie"
+  },
+  "UNIVERSITY_OF_HAMBURG": {
+    "n": "University of Hamburg 博士",
+    "u": "https://www.chemie.uni-hamburg.de/en/institute/lc/arbeitsgruppen/buchweitz/personen/buchweitz-maria.html",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.chemie.uni-hamburg.de/en/institute/lc/arbeitsgruppen/buchweitz/personen/buchweitz-maria.html"
+  },
+  "UNIVERSITY_MEDICAL_CENTER_MAINZ": {
+    "n": "University Medical Center Mainz 博士",
+    "u": "https://trr355.uni-mainz.de/projects/subcluster-b/project-b08",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://trr355.uni-mainz.de/projects/subcluster-b/project-b08"
+  },
+  "UNIVERSITY_OF_ARKANSAS": {
+    "n": "University of Arkansas 博士",
+    "u": "https://alternativeprotein.uark.edu/research/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://alternativeprotein.uark.edu/research/"
+  },
+  "JULIUS_KUHN_INSTITUT": {
+    "n": "Julius Kühn-Institut 博士",
+    "u": "https://www.julius-kuehn.de/zl/personal/p/benjamin-stich",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.julius-kuehn.de/zl/personal/p/benjamin-stich"
+  },
+  "LEIBNIZ_UNIVERSITY_HANNOVER": {
+    "n": "Leibniz University Hannover 博士",
+    "u": "https://research.uni-hannover.de/en/persons/knut-franke/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://research.uni-hannover.de/en/persons/knut-franke/"
+  },
+  "TECHNISCHE_HOCHSCHULE_OSTWESTFALEN_LIPPE": {
+    "n": "Technische Hochschule Ostwestfalen-Lippe 博士",
+    "u": "https://www.th-owl.de/files/studiengaenge/flyer/lebensmitteltechnologie-back-und-suesswaren_bachelor.pdf#page=1",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.th-owl.de/files/studiengaenge/flyer/lebensmitteltechnologie-back-und-suesswaren_bachelor.pdf#page=1"
+  },
+  "BAVARIAN_STATE_RESEARCH_CENTER_FOR_AGRIC": {
+    "n": "Bavarian State Research Center for Agriculture · LfL 博士",
+    "u": "https://www.lfl.bayern.de/ipz/ueberuns/037197/index.php",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.lfl.bayern.de/ipz/ueberuns/037197/index.php"
+  },
+  "KIEL_UNIVERSITY": {
+    "n": "Kiel University 博士",
+    "u": "https://www.uni-kiel.de/experts/index.php?eid=204&pr=1",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.uni-kiel.de/experts/index.php?eid=204&pr=1"
+  },
+  "BIOTASK_AG": {
+    "n": "biotask AG · 博士",
+    "u": "https://icc.or.at/images/CVs/ActiveFellows/Koehler_Peter_Biosketch_2020.pdf",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://icc.or.at/images/CVs/ActiveFellows/Koehler_Peter_Biosketch_2020.pdf"
+  },
+  "UNIVERSITY_OF_CALIFORNIA_SAN_DIEGO": {
+    "n": "University of California, San Diego 博士",
+    "u": "https://profiles.ucsd.edu/julian.schroeder",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://profiles.ucsd.edu/julian.schroeder"
+  },
+  "UNIVERSITY_OF_MISSISSIPPI": {
+    "n": "University of Mississippi 博士",
+    "u": "https://olemiss.edu/profiles/schen8",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://olemiss.edu/profiles/schen8"
+  },
+  "ARIZONA_STATE_UNIVERSITY": {
+    "n": "Arizona State University 博士",
+    "u": "https://search.asu.edu/profile/1194158",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://search.asu.edu/profile/1194158"
+  },
+  "BOYCE_THOMPSON_INSTITUTE": {
+    "n": "Boyce Thompson Institute 博士",
+    "u": "https://btiscience.org/faculty/andrew-nelson/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://btiscience.org/faculty/andrew-nelson/"
+  },
+  "CARNEGIE_SCIENCE_PASADENA": {
+    "n": "Carnegie Science / Pasadena 博士",
+    "u": "https://carnegiescience.edu/dr-adrien-burlacot",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://carnegiescience.edu/dr-adrien-burlacot"
+  },
+  "COLD_SPRING_HARBOR_LABORATORY": {
+    "n": "Cold Spring Harbor Laboratory 博士",
+    "u": "https://www.cshl.edu/research/plant-biology/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.cshl.edu/research/plant-biology/"
+  },
+  "DONALD_DANFORTH_PLANT_SCIENCE_CENTER": {
+    "n": "Donald Danforth Plant Science Center 博士",
+    "u": "https://www.danforthcenter.org/our-work/principal-investigators/andrea-eveland/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.danforthcenter.org/our-work/principal-investigators/andrea-eveland/"
+  },
+  "DUKE_UNIVERSITY": {
+    "n": "Duke University 博士",
+    "u": "https://scholars.duke.edu/person/sheng-yang.he",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://scholars.duke.edu/person/sheng-yang.he"
+  },
+  "HARVARD_UNIVERSITY": {
+    "n": "Harvard University 博士",
+    "u": "https://bbsphd.hms.harvard.edu/people/daniel-j-finley",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://bbsphd.hms.harvard.edu/people/daniel-j-finley"
+  },
+  "IOWA_STATE_UNIVERSITY": {
+    "n": "Iowa State University 博士",
+    "u": "https://www.bbmb.iastate.edu/people/alan-myers",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.bbmb.iastate.edu/people/alan-myers"
+  },
+  "JOHNS_HOPKINS_UNIVERSITY": {
+    "n": "Johns Hopkins University 博士",
+    "u": "https://biophysics.jhu.edu/directory/doug-barrick/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://biophysics.jhu.edu/directory/doug-barrick/"
+  },
+  "LOUISIANA_STATE_UNIVERSITY": {
+    "n": "Louisiana State University 博士",
+    "u": "https://www.lsu.edu/eng/bae/people/FacultyandStaff/subramaniam-sathivel.php",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.lsu.edu/eng/bae/people/FacultyandStaff/subramaniam-sathivel.php"
+  },
+  "MASSACHUSETTS_INSTITUTE_OF_TECHNOLOGY": {
+    "n": "Massachusetts Institute of Technology 博士",
+    "u": "https://wi.mit.edu/protein-form-and-function-disease",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://wi.mit.edu/protein-form-and-function-disease"
+  },
+  "MISSISSIPPI_STATE_UNIVERSITY": {
+    "n": "Mississippi State University 博士",
+    "u": "https://bchnhp.msstate.edu/people/zp7",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://bchnhp.msstate.edu/people/zp7"
+  },
+  "NORTHWESTERN_UNIVERSITY": {
+    "n": "Northwestern University 博士",
+    "u": "https://labs.feinberg.northwestern.edu/he/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://labs.feinberg.northwestern.edu/he/"
+  },
+  "RICE_UNIVERSITY": {
+    "n": "Rice University 博士",
+    "u": "https://profiles.rice.edu/faculty/bonnie-bartel",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://profiles.rice.edu/faculty/bonnie-bartel"
+  },
+  "SALK_INSTITUTE": {
+    "n": "Salk Institute 博士",
+    "u": "https://www.salk.edu/scientist/joseph-ecker/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.salk.edu/scientist/joseph-ecker/"
+  },
+  "SANFORD_BURNHAM_PREBYS": {
+    "n": "Sanford Burnham Prebys 博士",
+    "u": "https://sbpdiscovery.org/labs/kaufman-lab/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://sbpdiscovery.org/labs/kaufman-lab/"
+  },
+  "SCRIPPS_RESEARCH": {
+    "n": "Scripps Research 博士",
+    "u": "https://www.scripps.edu/faculty/cravatt/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.scripps.edu/faculty/cravatt/"
+  },
+  "STANFORD_UNIVERSITY": {
+    "n": "Stanford University 博士",
+    "u": "https://biology.stanford.edu/people/dominique-bergmann",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://biology.stanford.edu/people/dominique-bergmann"
+  },
+  "UMASS_CHAN_MEDICAL_SCHOOL": {
+    "n": "UMass Chan Medical School 博士",
+    "u": "https://www.umassmed.edu/mccb/faculty-MCCB/faculty-MCCB/faculty-profile-pages/haynes/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.umassmed.edu/mccb/faculty-MCCB/faculty-MCCB/faculty-profile-pages/haynes/"
+  },
+  "UNIVERSITY_OF_ALABAMA": {
+    "n": "University of Alabama 博士",
+    "u": "https://sites.ua.edu/lkong/research/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://sites.ua.edu/lkong/research/"
+  },
+  "UNIVERSITY_OF_ARIZONA": {
+    "n": "University of Arizona 博士",
+    "u": "https://spls.arizona.edu/content/jesse",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://spls.arizona.edu/content/jesse"
+  },
+  "UNIVERSITY_OF_CALIFORNIA_BERKELEY": {
+    "n": "University of California, Berkeley 博士",
+    "u": "https://mcbdev.berkeley.edu/faculty/ggd/dillina.html",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://mcbdev.berkeley.edu/faculty/ggd/dillina.html"
+  },
+  "UNIVERSITY_OF_CALIFORNIA_LOS_ANGELES": {
+    "n": "University of California, Los Angeles 博士",
+    "u": "https://bioscience.ucla.edu/people/chentao-lin/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://bioscience.ucla.edu/people/chentao-lin/"
+  },
+  "UNIVERSITY_OF_CALIFORNIA_RIVERSIDE": {
+    "n": "University of California, Riverside 博士",
+    "u": "https://plantbiology.ucr.edu/current-faculty",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://plantbiology.ucr.edu/current-faculty"
+  },
+  "UNIVERSITY_OF_CALIFORNIA_SAN_FRANCISCO": {
+    "n": "University of California, San Francisco 博士",
+    "u": "https://emcore.ucsf.edu/content/daniel-southworth-phd",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://emcore.ucsf.edu/content/daniel-southworth-phd"
+  },
+  "UNIVERSITY_OF_CHICAGO": {
+    "n": "University of Chicago 博士",
+    "u": "https://pincuslab.uchicago.edu/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://pincuslab.uchicago.edu/"
+  },
+  "UNIVERSITY_OF_CONNECTICUT": {
+    "n": "University of Connecticut 博士",
+    "u": "https://nusc.uconn.edu/yangchao-luo/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://nusc.uconn.edu/yangchao-luo/"
+  },
+  "UNIVERSITY_OF_MICHIGAN": {
+    "n": "University of Michigan 博士",
+    "u": "https://sites.lsa.umich.edu/mlium-lab/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://sites.lsa.umich.edu/mlium-lab/"
+  },
+  "UNIVERSITY_OF_MISSOURI": {
+    "n": "University of Missouri 博士",
+    "u": "https://cafnr.missouri.edu/directory/bing-yang/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://cafnr.missouri.edu/directory/bing-yang/"
+  },
+  "UNIVERSITY_OF_NEVADA_RENO": {
+    "n": "University of Nevada, Reno 博士",
+    "u": "https://www.unr.edu/bmb/directory/harper-jeff",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.unr.edu/bmb/directory/harper-jeff"
+  },
+  "UNIVERSITY_OF_NORTH_CAROLINA_AT_CHAPEL_H": {
+    "n": "University of North Carolina at Chapel Hill 博士",
+    "u": "https://unclineberger.org/directory/leslie-m-hicks/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://unclineberger.org/directory/leslie-m-hicks/"
+  },
+  "UNIVERSITY_OF_NOTRE_DAME": {
+    "n": "University of Notre Dame 博士",
+    "u": "https://clarklab.nd.edu/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://clarklab.nd.edu/"
+  },
+  "UNIVERSITY_OF_TENNESSEE_KNOXVILLE": {
+    "n": "University of Tennessee, Knoxville 博士",
+    "u": "https://utia.tennessee.edu/person/?id=5922",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://utia.tennessee.edu/person/?id=5922"
+  },
+  "UNIVERSITY_OF_TEXAS_AT_AUSTIN": {
+    "n": "University of Texas at Austin 博士",
+    "u": "https://molecularbiosci.utexas.edu/research/research-areas/plant-biology",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://molecularbiosci.utexas.edu/research/research-areas/plant-biology"
+  },
+  "UNIVERSITY_OF_UTAH": {
+    "n": "University of Utah 博士",
+    "u": "https://bioscience.utah.edu/faculty/hollien/index.php",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://bioscience.utah.edu/faculty/hollien/index.php"
+  },
+  "UNIVERSITY_OF_WASHINGTON": {
+    "n": "University of Washington 博士",
+    "u": "https://depts.washington.edu/bpsd/people/faculty/entry/rklevit/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://depts.washington.edu/bpsd/people/faculty/entry/rklevit/"
+  },
+  "UTAH_STATE_UNIVERSITY": {
+    "n": "Utah State University 博士",
+    "u": "https://caas.usu.edu/ndfs/directory.php",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://caas.usu.edu/ndfs/directory.php"
+  },
+  "VANDERBILT_UNIVERSITY": {
+    "n": "Vanderbilt University 博士",
+    "u": "https://as.vanderbilt.edu/biological-sciences/bio/lars-plate/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://as.vanderbilt.edu/biological-sciences/bio/lars-plate/"
+  },
+  "WASHINGTON_UNIVERSITY_IN_ST_LOUIS": {
+    "n": "Washington University in St. Louis 博士",
+    "u": "https://profiles.wustl.edu/en/persons/richard-vierstra",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://profiles.wustl.edu/en/persons/richard-vierstra"
+  },
+  "COLUMBIA_UNIVERSITY_MEDICAL_CENTER": {
+    "n": "Columbia University Medical Center 博士",
+    "u": "https://www.vagelos.columbia.edu/departments-centers/digestive-and-liver-diseases/research/our-researchers",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.vagelos.columbia.edu/departments-centers/digestive-and-liver-diseases/research/our-researchers"
+  },
+  "MAYO_CLINIC": {
+    "n": "Mayo Clinic 博士",
+    "u": "https://www.mayoclinic.org/biographies/murray-joseph-a-m-d/bio-20053816",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.mayoclinic.org/biographies/murray-joseph-a-m-d/bio-20053816"
+  },
+  "BETH_ISRAEL_DEACONESS_MEDICAL_CENTER_HAR": {
+    "n": "Beth Israel Deaconess Medical Center / Harvard Medical School 博士",
+    "u": "https://findadoc.bidmc.org/details/889",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://findadoc.bidmc.org/details/889"
+  },
+  "UNIVERSITY_OF_MUNSTER": {
+    "n": "University of Münster 博士",
+    "u": "https://www.uni-muenster.de/Biologie.IBBP/agschaewen/forschung/index.html",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.uni-muenster.de/Biologie.IBBP/agschaewen/forschung/index.html"
+  },
+  "CSSB_EMBL_HAMBURG": {
+    "n": "CSSB/EMBL · Hamburg 博士",
+    "u": "https://www.cssb-hamburg.de/research/research_groups/loew_group/index_eng.html",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.cssb-hamburg.de/research/research_groups/loew_group/index_eng.html"
+  },
+  "EMBL_HEIDELBERG": {
+    "n": "EMBL · Heidelberg 博士",
+    "u": "https://www.embl.org/groups/hentze/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.embl.org/groups/hentze/"
+  },
+  "FORSCHUNGSZENTRUM_JULICH": {
+    "n": "Forschungszentrum Jülich 博士",
+    "u": "https://www.fz-juelich.de/en/ibg/ibg-2/forschung/research-groups/root-dynamics",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.fz-juelich.de/en/ibg/ibg-2/forschung/research-groups/root-dynamics"
+  },
+  "FRAUNHOFER_IVV": {
+    "n": "Fraunhofer IVV 博士",
+    "u": "https://www.ivv.fraunhofer.de/en/about-us/institute-management/peter-eisner.html",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.ivv.fraunhofer.de/en/about-us/institute-management/peter-eisner.html"
+  },
+  "FRAUNHOFER_INSTITUTE_FOR_MOLECULAR_BIOLO": {
+    "n": "Fraunhofer Institute for Molecular Biology and Applied Ecology (IME) 博士",
+    "u": "https://www.ime.fraunhofer.de/de/Forschungsbereiche/MB/PFE.html",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.ime.fraunhofer.de/de/Forschungsbereiche/MB/PFE.html"
+  },
+  "FREIE_UNIVERSITAT_BERLIN": {
+    "n": "Freie Universität Berlin 博士",
+    "u": "https://www.dcps.fu-berlin.de/research/Departments-members/biochemistry_plants/schubert/index.html",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.dcps.fu-berlin.de/research/Departments-members/biochemistry_plants/schubert/index.html"
+  },
+  "GERMAN_INSTITUTE_OF_FOOD_TECHNOLOGIES_DI": {
+    "n": "German Institute of Food Technologies (DIL) 博士",
+    "u": "https://dil-ev.de/struktur-verarbeitung/produktinnovation/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://dil-ev.de/struktur-verarbeitung/produktinnovation/"
+  },
+  "GOETHE_UNIVERSITY_FRANKFURT": {
+    "n": "Goethe University Frankfurt 博士",
+    "u": "https://www.uni-frankfurt.de/de/fachbereich-15/institute/mbs/abteilungen/fragkost-schleiff",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.uni-frankfurt.de/de/fachbereich-15/institute/mbs/abteilungen/fragkost-schleiff"
+  },
+  "HEIDELBERG_UNIVERSITY": {
+    "n": "Heidelberg University 博士",
+    "u": "https://www.cos.uni-heidelberg.de/en/research-groups/cell-biology?overlay=menu",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.cos.uni-heidelberg.de/en/research-groups/cell-biology?overlay=menu"
+  },
+  "HOCHSCHULE_OSNABRUCK": {
+    "n": "Hochschule Osnabrück 博士",
+    "u": "https://www.hs-osnabrueck.de/prof-dr-stefan-toepfl/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.hs-osnabrueck.de/prof-dr-stefan-toepfl/"
+  },
+  "HUMBOLDT_UNIVERSITY_OF_BERLIN": {
+    "n": "Humboldt University of Berlin 博士",
+    "u": "https://fis.hu-berlin.de/converis/portal/detail/Person/400254582",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://fis.hu-berlin.de/converis/portal/detail/Person/400254582"
+  },
+  "LMU_MUNICH": {
+    "n": "LMU Munich 博士",
+    "u": "https://www.bio.lmu.de/en/research/research-fields/plant-sciences/plant-molecular-biology-prof.-dr.-dario-leister/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.bio.lmu.de/en/research/research-fields/plant-sciences/plant-molecular-biology-prof.-dr.-dario-leister/"
+  },
+  "MDC_BERLIN": {
+    "n": "MDC · Berlin 博士",
+    "u": "https://www.mdc-berlin.de/de/person/prof-dr-matthias-selbach",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.mdc-berlin.de/de/person/prof-dr-matthias-selbach"
+  },
+  "MAX_PLANCK_INSTITUTE_FOR_CHEMICAL_ECOLOG": {
+    "n": "Max Planck Institute for Chemical Ecology 博士",
+    "u": "https://www.ice.mpg.de/97139/natural-product-biosynthesis",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.ice.mpg.de/97139/natural-product-biosynthesis"
+  },
+  "MAX_PLANCK_INSTITUTE_FOR_MULTIDISCIPLINA": {
+    "n": "Max Planck Institute for Multidisciplinary Sciences 博士",
+    "u": "https://www.mpinat.mpg.de/urlaub",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.mpinat.mpg.de/urlaub"
+  },
+  "MAX_PLANCK_INSTITUTE_OF_BIOCHEMISTRY": {
+    "n": "Max Planck Institute of Biochemistry 博士",
+    "u": "https://www.biochem.mpg.de/schulman",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.biochem.mpg.de/schulman"
+  },
+  "MAX_PLANCK_INSTITUTE_OF_MOLECULAR_PHYSIO": {
+    "n": "Max Planck Institute of Molecular Physiology 博士",
+    "u": "https://www.mpi-dortmund.mpg.de/research-groups/musacchio",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.mpi-dortmund.mpg.de/research-groups/musacchio"
+  },
+  "PHILIPPS_UNIVERSITY_MARBURG": {
+    "n": "Philipps University Marburg 博士",
+    "u": "https://www.uni-marburg.de/de/fb17/fachgebiete/zellbiologie/ag-buerstenbinder/team/prof-dr-katharina-buerstenbinder",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.uni-marburg.de/de/fb17/fachgebiete/zellbiologie/ag-buerstenbinder/team/prof-dr-katharina-buerstenbinder"
+  },
+  "RPTU_KAISERSLAUTERN_LANDAU": {
+    "n": "RPTU Kaiserslautern-Landau 博士",
+    "u": "https://www.stressistance.de/research/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.stressistance.de/research/"
+  },
+  "RWTH_AACHEN_UNIVERSITY": {
+    "n": "RWTH Aachen University 博士",
+    "u": "https://rwthcontacts.rwth-aachen.de/person/PER-SNWR7R5",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://rwthcontacts.rwth-aachen.de/person/PER-SNWR7R5"
+  },
+  "RUHR_UNIVERSITY_BOCHUM": {
+    "n": "Ruhr University Bochum 博士",
+    "u": "https://www.mep.ruhr-uni-bochum.de/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.mep.ruhr-uni-bochum.de/"
+  },
+  "TU_DORTMUND_UNIVERSITY": {
+    "n": "TU Dortmund University 博士",
+    "u": "https://www.imprs-cmb.mpg.de/join/apply/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.imprs-cmb.mpg.de/join/apply/"
+  },
+  "UNIVERSITY_OF_BAYREUTH": {
+    "n": "University of Bayreuth 博士",
+    "u": "https://www.bioanalytik.uni-bayreuth.de/en/team/roempp_andreas/index.php",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.bioanalytik.uni-bayreuth.de/en/team/roempp_andreas/index.php"
+  },
+  "UNIVERSITY_OF_COLOGNE": {
+    "n": "University of Cologne 博士",
+    "u": "https://www.ag-zuccaro.botanik.uni-koeln.de/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.ag-zuccaro.botanik.uni-koeln.de/"
+  },
+  "UNIVERSITY_OF_FREIBURG": {
+    "n": "University of Freiburg 博士",
+    "u": "https://uni-freiburg.de/med-biochemie/startseite/arbeitsgruppen/kraft/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://uni-freiburg.de/med-biochemie/startseite/arbeitsgruppen/kraft/"
+  },
+  "UNIVERSITY_OF_GREIFSWALD": {
+    "n": "University of Greifswald 博士",
+    "u": "https://biochemie.uni-greifswald.de/forschung/forschung-in-den-arbeitskreisen/ordner-aks-lehrstuehle/proteinbiochemie-1/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://biochemie.uni-greifswald.de/forschung/forschung-in-den-arbeitskreisen/ordner-aks-lehrstuehle/proteinbiochemie-1/"
+  },
+  "UNIVERSITY_OF_POTSDAM": {
+    "n": "University of Potsdam 博士",
+    "u": "https://www.uni-potsdam.de/en/ibb-epigenetics/mitarbeiter",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.uni-potsdam.de/en/ibb-epigenetics/mitarbeiter"
+  },
+  "UNIVERSITY_OF_REGENSBURG": {
+    "n": "University of Regensburg 博士",
+    "u": "https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-dresselhaus",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-dresselhaus"
+  },
+  "UNIVERSITY_OF_TUBINGEN": {
+    "n": "University of Tübingen 博士",
+    "u": "https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/zentren/zentrum-fuer-molekularbiologie-der-pflanzen/research/research-groups/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/zentren/zentrum-fuer-molekularbiologie-der-pflanzen/research/research-groups/"
+  },
+  "UNIVERSITY_OF_WURZBURG": {
+    "n": "University of Würzburg 博士",
+    "u": "https://www.biozentrum.uni-wuerzburg.de/bot1/forschung/geiger/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.biozentrum.uni-wuerzburg.de/bot1/forschung/geiger/"
+  },
+  "OSNABRUCK_UNIVERSITY": {
+    "n": "Osnabrück University 博士",
+    "u": "https://www.bogos.uni-osnabrueck.de/Die%20Belegschaft/Stellvertretender%20Direktor.html",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.bogos.uni-osnabrueck.de/Die%20Belegschaft/Stellvertretender%20Direktor.html"
+  },
+  "UNIVERSITY_OF_KONSTANZ": {
+    "n": "University of Konstanz 博士",
+    "u": "https://www.biologie.uni-konstanz.de/isono/team/professor-dr-erika-isono/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.biologie.uni-konstanz.de/isono/team/professor-dr-erika-isono/"
+  },
+  "FRIEDRICH_SCHILLER_UNIVERSITY_JENA": {
+    "n": "Friedrich Schiller University Jena 博士",
+    "u": "https://www.bio.uni-jena.de/33594/uni-prof-dr-stefan-lorkowski",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.bio.uni-jena.de/33594/uni-prof-dr-stefan-lorkowski"
+  },
+  "AALBORG_UNIVERSITY": {
+    "n": "Aalborg University 博士",
+    "u": "https://vbn.aau.dk/en/persons/kln/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://vbn.aau.dk/en/persons/kln/"
+  },
+  "UNIVERSITY_OF_SOUTHERN_DENMARK": {
+    "n": "University of Southern Denmark 博士",
+    "u": "https://portal.findresearcher.sdu.dk/en/persons/mathias-porsmose-clausen/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://portal.findresearcher.sdu.dk/en/persons/mathias-porsmose-clausen/"
+  },
+  "JOSIP_JURAJ_STROSSMAYER_UNIVERSITY_OF_OS": {
+    "n": "Josip Juraj Strossmayer University of Osijek 博士",
+    "u": "https://www.ptfos.unios.hr/ptf/index.php/zavodi-i-katedre/zavod-za-prehrambene-tehnologije",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.ptfos.unios.hr/ptf/index.php/zavodi-i-katedre/zavod-za-prehrambene-tehnologije"
+  },
+  "AGRICULTURAL_UNIVERSITY_OF_ICELAND": {
+    "n": "Agricultural University of Iceland 博士",
+    "u": "https://www.lbhi.is/en/university/human-resources/staff",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.lbhi.is/en/university/human-resources/staff"
+  },
+  "UNIVERSITY_OF_GUELPH": {
+    "n": "University of Guelph 博士",
+    "u": "https://www.uoguelph.ca/foodscience/people/iris-joye",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.uoguelph.ca/foodscience/people/iris-joye"
+  },
+  "BUDAPEST_UNIVERSITY_OF_TECHNOLOGY_AND_EC": {
+    "n": "Budapest University of Technology and Economics 博士",
+    "u": "https://kompetencia.bme.hu/researchers/111-dr-sandor-tomoskozi/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://kompetencia.bme.hu/researchers/111-dr-sandor-tomoskozi/"
+  },
+  "MIDDLE_EAST_TECHNICAL_UNIVERSITY": {
+    "n": "Middle East Technical University 博士",
+    "u": "https://fde.metu.edu.tr/en/prof-dr-serpil-sahin",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://fde.metu.edu.tr/en/prof-dr-serpil-sahin"
+  },
+  "UNIVERSITY_OF_NOVI_SAD": {
+    "n": "University of Novi Sad 博士",
+    "u": "https://fins.uns.ac.rs/scientist/dr-milica-pojic/?lang=en",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://fins.uns.ac.rs/scientist/dr-milica-pojic/?lang=en"
+  },
+  "AGRICULTURAL_UNIVERSITY_OF_ATHENS": {
+    "n": "Agricultural University of Athens 博士",
+    "u": "https://w1.aua.gr/etda/en/faculty/ioanna-g-mandala/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://w1.aua.gr/etda/en/faculty/ioanna-g-mandala/"
+  },
+  "ARISTOTLE_UNIVERSITY_OF_THESSALONIKI": {
+    "n": "Aristotle University of Thessaloniki 博士",
+    "u": "https://people.auth.gr/athlazar/?lang=en",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://people.auth.gr/athlazar/?lang=en"
+  },
+  "FREE_UNIVERSITY_OF_BOZEN_BOLZANO": {
+    "n": "Free University of Bozen-Bolzano 博士",
+    "u": "https://www.unibz.it/it/faculties/agricultural-environmental-food-sciences/academic-staff/person/32209-marco-gobbetti",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.unibz.it/it/faculties/agricultural-environmental-food-sciences/academic-staff/person/32209-marco-gobbetti"
+  },
+  "SAPIENZA_UNIVERSITY_OF_ROME": {
+    "n": "Sapienza University of Rome 博士",
+    "u": "https://research.uniroma1.it/microbiologia-e-biotecnologie-alimentari-e-agro-ambientali",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://research.uniroma1.it/microbiologia-e-biotecnologie-alimentari-e-agro-ambientali"
+  },
+  "UNIVERSITY_OF_MILAN": {
+    "n": "University of Milan 博士",
+    "u": "https://www.unimi.it/it/ugov/person/alberto-barbiroli",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.unimi.it/it/ugov/person/alberto-barbiroli"
+  },
+  "NOFIMA": {
+    "n": "Nofima 博士",
+    "u": "https://nofima.no/ansatte/anne-rieder/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://nofima.no/ansatte/anne-rieder/"
+  },
+  "TOMAS_BATA_UNIVERSITY_IN_ZLIN": {
+    "n": "Tomas Bata University in Zlín 博士",
+    "u": "https://ft.utb.cz/en/faculty/general-information/structure/departments-2/department-of-food-technology/about-the-department/mixolab-2/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://ft.utb.cz/en/faculty/general-information/structure/departments-2/department-of-food-technology/about-the-department/mixolab-2/"
+  },
+  "UNIVERSITY_OF_CHEMISTRY_AND_TECHNOLOGY_P": {
+    "n": "University of Chemistry and Technology Prague 博士",
+    "u": "https://fpbt.vscht.cz/pracoviste?jazyk=cs&lang=cs",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://fpbt.vscht.cz/pracoviste?jazyk=cs&lang=cs"
+  },
+  "AUCKLAND_UNIVERSITY_OF_TECHNOLOGY": {
+    "n": "Auckland University of Technology 博士",
+    "u": "https://www.aut.ac.nz/study/study-options/science/academic-staff",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.aut.ac.nz/study/study-options/science/academic-staff"
+  },
+  "FONTERRA_RESEARCH_DEVELOPMENT_CENTRE": {
+    "n": "Fonterra Research & Development Centre 博士",
+    "u": "https://riddet.ac.nz/about-us?catid=9&id=56&view=article",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://riddet.ac.nz/about-us?catid=9&id=56&view=article"
+  },
+  "UNIVERSITY_OF_WAIKATO": {
+    "n": "University of Waikato 博士",
+    "u": "https://www.waikato.ac.nz/about/faculties-schools/science/staff/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.waikato.ac.nz/about/faculties-schools/science/staff/"
+  },
+  "VICTORIA_UNIVERSITY_OF_WELLINGTON": {
+    "n": "Victoria University of Wellington 博士",
+    "u": "https://www.wgtn.ac.nz/ferrier/about",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.wgtn.ac.nz/ferrier/about"
+  },
+  "LESAFFRE": {
+    "n": "Lesaffre 博士",
+    "u": "https://www.lesaffre.com/newsroom/innovation-solutions/at-the-heart-of-oven-spring-unexpected-yeast-activity-during-baking/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.lesaffre.com/newsroom/innovation-solutions/at-the-heart-of-oven-spring-unexpected-yeast-activity-during-baking/"
+  },
+  "CIRAD_QUALISUD": {
+    "n": "CIRAD QualiSud 博士",
+    "u": "https://www.cirad.fr/en/cirad-news/news/2025/legumes-nutrition-security-africa",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.cirad.fr/en/cirad-news/news/2025/legumes-nutrition-security-africa"
+  },
+  "CNRS_UNIVERSITE_DE_MONTPELLIER_CHARLES_C": {
+    "n": "CNRS Université de Montpellier Charles Coulomb Laboratory 博士",
+    "u": "https://coulomb.umontpellier.fr/en/laurence-ramos-winner-of-the-maurice-couette-grand-prize/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://coulomb.umontpellier.fr/en/laurence-ramos-winner-of-the-maurice-couette-grand-prize/"
+  },
+  "INLIFE_INSTITUTE_OF_ANIMAL_REPRODUCTION_": {
+    "n": "InLife / Institute of Animal Reproduction and Food Research, Polish Academy of Sciences 博士",
+    "u": "https://pan.olsztyn.pl/contact/staff-list/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://pan.olsztyn.pl/contact/staff-list/"
+  },
+  "UNIVERSITY_OF_AGRICULTURE_IN_KRAKOW": {
+    "n": "University of Agriculture in Krakow 博士",
+    "u": "https://wtz.urk.edu.pl/d/gDHEFQT49XRA6Nz4rVA0GBkRuRRYtBy9cKBtKd31MTk0bMhtUc20aAyJKe20fRGtWGDxZHikDBFwjV1J8IxsOHBJ_V0A-IkoQK0ptbQFOR14fNVJVZkADUD5PGSUgWFhNMSEaXSV1FFEjDTMmF2hdU0p2BEd_V0ECMQ/departmentofcarbohydratetechnologyandcerealprocessing.pdf",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://wtz.urk.edu.pl/d/gDHEFQT49XRA6Nz4rVA0GBkRuRRYtBy9cKBtKd31MTk0bMhtUc20aAyJKe20fRGtWGDxZHikDBFwjV1J8IxsOHBJ_V0A-IkoQK0ptbQFOR14fNVJVZkADUD5PGSUgWFhNMSEaXSV1FFEjDTMmF2hdU0p2BEd_V0ECMQ/departmentofcarbohydratetechnologyandcerealprocessing.pdf"
+  },
+  "CSIRO_AGRICULTURE_AND_FOOD": {
+    "n": "CSIRO Agriculture and Food 博士",
+    "u": "https://people.csiro.au/h/c/crispin-howitt",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://people.csiro.au/h/c/crispin-howitt"
+  },
+  "UNIVERSITY_COLLEGE_CORK": {
+    "n": "University College Cork 博士",
+    "u": "https://www.ucc.ie/en/cerealscience/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.ucc.ie/en/cerealscience/"
+  },
+  "TEAGASC_FOOD_RESEARCH_CENTRE_ASHTOWN": {
+    "n": "Teagasc Food Research Centre, Ashtown 博士",
+    "u": "https://teagasc.ie/people/eimear-gallager/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://teagasc.ie/people/eimear-gallager/"
+  },
+  "TEAGASC_FOOD_RESEARCH_CENTRE_MOOREPARK": {
+    "n": "Teagasc Food Research Centre, Moorepark 博士",
+    "u": "https://teagasc.ie/people/andre-brodkorb/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://teagasc.ie/people/andre-brodkorb/"
+  },
+  "EMPA": {
+    "n": "Empa 博士",
+    "u": "https://www.empa.ch/web/s302/team",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.empa.ch/web/s302/team"
+  },
+  "FHNW": {
+    "n": "FHNW 博士",
+    "u": "https://www.fhnw.ch/en/life-sciences/research-services/research/fields/proteins-and-enzymes",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.fhnw.ch/en/life-sciences/research-services/research/fields/proteins-and-enzymes"
+  },
+  "FMI": {
+    "n": "FMI 博士",
+    "u": "https://www.fmi.ch/research-groups/groupleader.html?group=140",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.fmi.ch/research-groups/groupleader.html?group=140"
+  },
+  "PSI": {
+    "n": "PSI 博士",
+    "u": "https://www.psi.ch/en/lbr/standfuss-research",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.psi.ch/en/lbr/standfuss-research"
+  },
+  "USI_IRB": {
+    "n": "USI / IRB 博士",
+    "u": "https://irb.usi.ch/structural-biology/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://irb.usi.ch/structural-biology/"
+  },
+  "WSL": {
+    "n": "WSL 博士",
+    "u": "https://www.wsl.ch/en/about-wsl/organisation/research-units/biodiversity-and-conservation-biology/ecological-genetics/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.wsl.ch/en/about-wsl/organisation/research-units/biodiversity-and-conservation-biology/ecological-genetics/"
+  },
+  "STEFAN_CEL_MARE_UNIVERSITY_OF_SUCEAVA": {
+    "n": "Ștefan cel Mare University of Suceava 博士",
+    "u": "https://usv.ro/fisiere_utilizator/file/Doctorat/2025/admitere/Propunere_teme_de_cercetare_admitere_2025_2026_SDSAI.pdf",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://usv.ro/fisiere_utilizator/file/Doctorat/2025/admitere/Propunere_teme_de_cercetare_admitere_2025_2026_SDSAI.pdf"
+  },
+  "UNIVERSITY_OF_HELSINKI": {
+    "n": "University of Helsinki 博士",
+    "u": "https://www.helsinki.fi/sv/om-oss/personer/personsokning/kati-katina-9123927",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.helsinki.fi/sv/om-oss/personer/personsokning/kati-katina-9123927"
+  },
+  "VTT_TECHNICAL_RESEARCH_CENTRE_OF_FINLAND": {
+    "n": "VTT Technical Research Centre of Finland 博士",
+    "u": "https://www.vttresearch.com/en/contact-us/emilia-nordlund",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.vttresearch.com/en/contact-us/emilia-nordlund"
+  },
+  "JAMES_HUTTON_INSTITUTEUNIVERSITY_OF_DUND": {
+    "n": "James Hutton Institute / University of Dundee 博士",
+    "u": "https://www.hutton.ac.uk/people/robbie-waugh/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.hutton.ac.uk/people/robbie-waugh/"
+  },
+  "UNIVERSITY_OF_GRONINGEN": {
+    "n": "University of Groningen 博士",
+    "u": "https://www.rug.nl/staff/m.j.e.c.van.der.maarel/?lang=en",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.rug.nl/staff/m.j.e.c.van.der.maarel/?lang=en"
+  },
+  "UNIVERSITY_OF_LISBON": {
+    "n": "University of Lisbon 博士",
+    "u": "https://www.isa.ulisboa.pt/membro-equipa/anabela-raymundo",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.isa.ulisboa.pt/membro-equipa/anabela-raymundo"
+  },
+  "CIAL": {
+    "n": "CIAL 博士",
+    "u": "https://www.csic.es/sites/default/files/666468.pdf",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.csic.es/sites/default/files/666468.pdf"
+  },
+  "IATA_CSIC": {
+    "n": "IATA-CSIC 博士",
+    "u": "https://www.uv.es/uvweb/doctoral-food-sciences/en/presentation/professorat-1286038466055.html",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.uv.es/uvweb/doctoral-food-sciences/en/presentation/professorat-1286038466055.html"
+  },
+  "UNIVERSITAT_DE_VALENCIA": {
+    "n": "Universitat de València 博士",
+    "u": "https://www.uv.es/uvweb/doctoral-food-sciences/en/presentation/professorat-1286038466055.html",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.uv.es/uvweb/doctoral-food-sciences/en/presentation/professorat-1286038466055.html"
+  },
+  "UNIVERSITY_OF_VALENCIAIATA": {
+    "n": "University of Valencia / IATA 博士",
+    "u": "https://www.uv.es/uvweb/doctoral-food-sciences/en/presentation/professorat-1286038466055.html",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.uv.es/uvweb/doctoral-food-sciences/en/presentation/professorat-1286038466055.html"
+  },
+  "UNIVERSITY_OF_VALLADOLID": {
+    "n": "University of Valladolid 博士",
+    "u": "https://innograinlab.uva.es/manuel-gomez/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://innograinlab.uva.es/manuel-gomez/"
   }
 }
