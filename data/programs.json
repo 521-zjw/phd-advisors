@@ -1384,5 +1384,24 @@
     "d": "秋季：12 月 1 日前材料齐全者优先考虑录取与全校奖学金提名，逾期最终截止 5 月 15 日；春季截止 10 月 1 日，春季不授予奖学金。官方页只写月日，未写年份。论文型博士须在提交申请后找到愿意担任导师的教师。GRE 不要求",
     "o": "cycle",
     "s": "https://grad.illinois.edu/admissions/international-applicants"
+  },
+  "UMASS_FS": {
+    "n": "University of Massachusetts Amherst Food Science PhD",
+    "u": "https://www.umass.edu/food-science/academics/graduate-program",
+    "l": "TOEFL iBT 80（旧版）或新版 4.0（2026-01-21 起）/ IELTS 6.5",
+    "g": "3.0 或以上（院系研究生 FAQ 与 MS/Ph.D. 要求页）",
+    "d": "秋季 2 月 1 日；春季 10 月 1 日。研究生院 PhD 页列出秋季截止 2027-02-01、春季截止 2026-10-01。须先获得教师同意指导",
+    "dd": "2027-02-01",
+    "o": "cycle",
+    "s": "https://www.umass.edu/graduate/academics/phd-food-science"
+  },
+  "UNINE": {
+    "n": "University of Neuchâtel 博士",
+    "u": "https://www.unine.ch/sciences/en/programs/phd/",
+    "l": "未明确",
+    "g": "须持有硕士或同等学历；GPA 未明确",
+    "d": "未公布固定截止日期；须先获得教授书面同意担任论文导师，并获学院同意课题",
+    "o": "rolling",
+    "s": "https://www.unine.ch/admission/registration-and-conditions/"
   }
 }
