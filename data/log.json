@@ -223,5 +223,10 @@
     "date": "2026-12-30",
     "title": "补录比利时、加拿大及瓦赫宁根谷物烘焙相关导师：新增 5 位高匹配与 3 个项目",
     "detail": "按 2026-12-30 补充名单，在同一更新中核验并新增尚未入库的导师。未删除既有记录、项目键或日志，未改既有 id 与首次收录日期 a，也未改动已在库的 Katharina Scherf、Thomas Becker、Paola Tosi、Jorge Dubcovsky、Yonghui Li。新增高匹配 5 位：be-delcour（Jan Delcour，KU Leuven；实验室官方介绍写明面团搅拌与烘焙，人员页列有小麦面筋网络研究，职称为 Professor emeritus）、nl-renzetti（Stefano Renzetti，WUR；官方专长包括烘焙制品、淀粉与面筋）、ca-rosell（Cristina Rosell，University of Manitoba；官方页写明面团与烘焙制品，联系页写明目前不接收研究生，已标为已截止）、ca-malalgoda（Maneka Malalgoda，University of Manitoba；官方页写明谷物化学与加工品质，并讲授烘焙科学与技术）、ca-fu（Bin Xiao Fu，Canadian Grain Commission；官方专长包括小麦品质和与烘焙面团强度相关的面筋蛋白组成，并任曼尼托巴大学兼职教授）。新增项目键：KULEUVEN_PHD、UMANITOBA_FHNS、CGC。Renzetti 复用 WUR。名单中的澳大利亚标题未附人名，未据此新增澳大利亚导师。此前已写入但尚未提交的每日简报与 IRTA REWHEAT 补录保持不变。"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "补录对话中点名且尚未入库的导师：新增 88 位（含 4 位高匹配）与 10 个项目",
+    "detail": "按 2026-12-30 要求，把过往对话中当作潜在博士导师点名、但网站尚未收录的人，在核对官方页后补入。基线为 main 上 266 条记录。未删除既有记录、项目键或日志，未改既有 id 与首次收录日期 a。新增记录首次收录日期为 2026-12-30。新增高匹配 4 位：us-zhang-guorong（官方育种目标包括制粉与烘焙品质）、us-smith-scott（官方页写明研究损伤小麦粉以提高烘焙品质）、uk-grassby（官方专长包括抗性淀粉）、us-karwe（系教师名单列出微波烘焙）。其余新增为非高匹配。已退休并标已退休：Donald Thompson、Gregory Ziegler、Gail Taylor、Graham Moore。Lauren Brzozowski 实验室招生页写明目前没有研究生空缺，标为已截止。剑桥 Biosciences DTP 本轮截止已过，相关新增记录标为已截止。David Van Sanford 的学院与小麦育种官方页仍列为 Professor / Principal Investigator，未标已退休。新增国家：土耳其、沙特阿拉伯。页面静态文案中的国家数改为与当前记录一致。未收录：名单中的候选人此前均不在库，故无因已在库而跳过的人员。明确不加入：Ella Booth、Simardeep Kaur、Sabrina Geisslitz、Paula Castellari、Aniek Tiggeloven、Luis Esquivel Cervantes、Megan Engel、Ayax Del Valle、闫月明、叶兴国。Charles Brennan 的奥塔哥大学页面本次返回 403，未能打开官方人员页。Yongfang Wan 的 Rothamsted 人员页本次返回 403，未能核验。Anneke Prins 的 Rothamsted 官方页确认其为植物生物化学家，但未证明可独立指导博士。Richard Bell 的 Murdoch 官方名单仅列为 Emeritus Professor，本次打开的页面未确认其当前导师身份。Michael Rychlik 按排除条件未收录：对话只把他当作微量成分分析人员，而不是作为导师点名收录。未编造邮箱、截止日期或研究方向。"
   }
 ]
