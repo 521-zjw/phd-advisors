@@ -243,5 +243,10 @@
     "date": "2026-12-30",
     "title": "补录 Girish Ganjyal：新增 1 位导师与 1 个项目",
     "detail": "按 2026-12-30 要求，补录 Junwei Zhang 点名、但网站尚未收录的 Washington State University 导师 Girish Ganjyal。基线为 main 上 360 条记录、91 个项目、48 条日志。未删除既有记录、项目键或日志，未改既有 id、首次收录日期 a、项目键或旧日志。新增 us-ganjyal：School of Food Science 官方人员页职称为 Professor, Extension Food Processing Specialist；研究方向按该页写入食品原料与多种作物食品加工中的实际问题，涉及豆类、藜麦、荞麦、小麦、玉米、大麦、小米等，加工技术专长包括挤压、烘焙、油炸与直接蒸汽喷射。该页邀请项目方向内的博士申请人发送两页研究陈述与简历，并写明已作为主要导师指导研究生。研究重点是食品加工与原料，不是小麦贮藏蛋白、面筋结构或以烘焙品质为核心，未标高匹配。官方人员页未使用 Laboratory Director 作为职称，记录未采用该称呼。既有项目键 WSU_CSS 为 Crop Science，与其所在 School of Food Science 不符，故新增项目键 WSU_SFS。语言、GPA 与优先截止取自院系研究生项目页、研究生院食品科学博士页与研究生院国际生要求页。官方截止说明只写秋季 1 月 10 日、春季 7 月 1 日，未写年份，故未写 dd。官方页未列出该导师的在招博士岗位或单独截止日期，故未写 ad、add 或 x。未编造邮箱、截止日期或在招空缺。"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "补录 Bruce Hamaker：新增 1 位高匹配导师",
+    "detail": "按 2026-12-30 要求，在已含 Girish Ganjyal 的 PR 分支上补录 Junwei Zhang 点名、但网站尚未收录的 Purdue University 导师 Bruce Hamaker。基线为本分支 361 条记录、92 个项目、49 条日志。未删除既有记录、项目键或日志，未改既有 id、首次收录日期 a、项目键或旧日志。新增 us-hamaker：学院官方人员页职称为 Distinguished Professor of Food Science/Roy L. Whistler Chair，并写明其为 Whistler Center for Carbohydrate Research 主任，院系为 Food Science。主要研究方向为碳水化合物与健康、谷物淀粉与蛋白结构-功能关系、谷物化学与加工。官方页把谷物淀粉与蛋白结构-功能关系列为主要研究方向，符合小麦淀粉与谷物品质相关的高匹配标准，故标高匹配。复用既有项目键 PURDUE_FS，该键已用于 Senay Simsek。官方页未列出该导师的在招博士岗位或单独截止日期，故未写 ad、add 或 x。未编造邮箱、截止日期或在招空缺。Girish Ganjyal 记录保留。"
   }
 ]
