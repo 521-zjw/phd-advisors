@@ -857,5 +857,14 @@
     "dd": "2026-12-15",
     "o": "cycle",
     "s": "https://academiccatalog.umd.edu/graduate/programs/nutrition-food-science-nfsc/"
+  },
+  "WSU_SFS": {
+    "n": "Washington State University School of Food Science 博士",
+    "u": "https://sfs.wsu.edu/prospective-students/graduate-programs/",
+    "l": "院系招生页写国际生语言要求见研究生院。研究生院最低：TOEFL iBT 75（听力 17、口语 20）；2026-01-21 起新版总分 4（听力 4.5、口语 4）；IELTS 总分 6.5（听力 6.5、口语 6.0）；Duolingo 105（Conversation 110）；PTEA 56。项目页写国际申请人须达到研究生院英语最低线，未另列更高分数",
+    "g": "3.0 或以上（院系招生页，按研究生院规定）。博士一般须已完成论文型硕士。GRE 非必需，申请助研时建议提交",
+    "d": "优先截止：秋季 1 月 10 日，春季 7 月 1 日。材料须在这些日期前齐全，以便录取和/或助研考虑。官方页只写月日，未写年份。须有院系教师同意担任导师，并有确定的资助来源",
+    "o": "cycle",
+    "s": "https://gradschool.wsu.edu/international-requirements/"
   }
 }
