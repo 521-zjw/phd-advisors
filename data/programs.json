@@ -914,5 +914,258 @@
     "d": "岗位制；博士岗位每年公布九次（2、3、4、5、6、9、10、11、12 月）。录取后受雇为博士生",
     "o": "jobs",
     "s": "https://www.kth.se/en/studies/phd/become-a-phd-student/entry-requirements-for-doctoral-studies-1.520175"
+  },
+  "NMBU_BIO": {
+    "n": "NMBU Faculty of Biosciences 博士",
+    "u": "https://www.nmbu.no/en/about/vacancies",
+    "l": "TOEFL iBT 92 / IELTS Academic 7.0 / PTE Academic 65（NMBU 英语授课项目语言要求页，博士栏；博士规章第 5-2 条亦列相同分数，并允许挪威高中英语等其他途径）",
+    "g": "须持有相关硕士学位或同等学历。Biosciences 博士项目页写明硕士阶段成绩通常须位于同届前一半；GPA 未明确",
+    "d": "岗位制。Biosciences 博士项目页写申请截止见具体招聘广告。申请 NMBU 博士岗位同时申请博士入学。须证明整个博士期间有全额资助",
+    "o": "jobs",
+    "s": "https://lovdata.no/dokument/SFE/forskrift/2024-11-13-3024/KAPITTEL_2"
+  },
+  "ABERDEEN": {
+      "n": "University of Aberdeen 博士",
+      "u": "https://www.abdn.ac.uk/study/postgraduate-research/",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://www.abdn.ac.uk/study/postgraduate-research/"
+  },
+  "ATB": {
+      "n": "ATB Potsdam 博士",
+      "u": "https://www.atb-potsdam.de/en/career/offers-for-phd-students",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://www.atb-potsdam.de/en/career/offers-for-phd-students"
+  },
+  "AUCKLAND": {
+      "n": "University of Auckland 博士",
+      "u": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/doctor-of-philosophy-phd.html",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/doctor-of-philosophy-phd.html"
+  },
+  "BONN": {
+      "n": "University of Bonn 博士",
+    "u": "https://www.uni-bonn.de/en/research-and-teaching/ecrs/considering-a-doctorate",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.uni-bonn.de/en/research-and-teaching/ecrs/considering-a-doctorate/first-steps"
+  },
+  "CSU_AU": {
+      "n": "Charles Sturt University 博士",
+      "u": "https://study.csu.edu.au/research",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://study.csu.edu.au/research"
+  },
+  "DTU": {
+      "n": "Technical University of Denmark 博士",
+      "u": "https://www.dtu.dk/english/education/phd",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "随岗位滚动",
+      "o": "jobs",
+      "s": "https://www.dtu.dk/english/education/phd"
+  },
+  "HARPER": {
+      "n": "Harper Adams University 研究生研究",
+      "u": "https://www.harper-adams.ac.uk/research/",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://www.harper-adams.ac.uk/research/"
+  },
+  "IGZ": {
+      "n": "IGZ Großbeeren 博士",
+      "u": "https://igzev.de/en/career",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://igzev.de/en/career"
+  },
+  "IPB": {
+      "n": "Leibniz Institute of Plant Biochemistry（IPB Halle）博士",
+    "u": "https://www.ipb-halle.de/en/career/phd-program",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "博士候选人通常在 Martin Luther University Halle-Wittenberg 注册。可通过公开博士岗位申请，或直接联系课题组长。语言、GPA 与统一截止日期未公布",
+    "o": "jobs",
+    "s": "https://www.ipb-halle.de/en/career/phd-program"
+  },
+  "MONASH": {
+      "n": "Monash University 研究生研究",
+      "u": "https://www.monash.edu/graduate-research/study/apply",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "表格备注写奖学金 R1 截止 2027-01-31；本次未再打开该申请页复核年份以外细节",
+      "o": "none",
+      "s": "https://www.monash.edu/graduate-research/study/apply"
+  },
+  "MPIBIO": {
+      "n": "MPI for Biology Tübingen IMPRS 博士",
+      "u": "https://www.phd.tuebingen.mpg.de/3849/Apply-to-IMPRS",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "表格备注写截止 2027-01-18；本次未再打开该页复核",
+      "o": "none",
+      "s": "https://www.phd.tuebingen.mpg.de/3849/Apply-to-IMPRS"
+  },
+  "MPIKG": {
+      "n": "MPIKG / IMPRS 博士",
+      "u": "https://imprs.mpikg.mpg.de/home/applications/",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "表格备注写申请页标注 2027-03-15；本次未再打开该页复核",
+      "o": "none",
+      "s": "https://imprs.mpikg.mpg.de/home/applications/"
+  },
+  "MPIMP": {
+      "n": "MPI-MP IMPRS 博士",
+      "u": "https://www.mpimp-golm.mpg.de/IMPRS-PhD/IMPRS-application-call",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://www.mpimp-golm.mpg.de/IMPRS-PhD/IMPRS-application-call"
+  },
+  "MPIPZ": {
+      "n": "MPIPZ IMPRS 博士",
+      "u": "https://www.mpipz.mpg.de/imprs/imprs-application",
+      "l": "申请页写明须具备扎实英语；TOEFL 或 IELTS 非强制",
+      "g": "须持有相关硕士或同等学历；GPA 未明确",
+      "d": "2027 申请截止 2027-01-05 23:59（中欧时间）；推荐信截止 2027-01-19",
+      "dd": "2027-01-05",
+      "o": "cycle",
+      "s": "https://www.mpipz.mpg.de/imprs/imprs-application"
+  },
+  "MPIP_MAINZ": {
+      "n": "Max Planck Institute for Polymer Research 博士",
+    "u": "https://www.mpip-mainz.mpg.de/1006271/Graduiertenausbildung",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "申请直接交给各研究组或主任；学位在 Johannes Gutenberg University Mainz 注册。截止日期未公布",
+    "o": "none",
+    "s": "https://www.mpip-mainz.mpg.de/238147/Application"
+  },
+  "MPITM": {
+      "n": "MPI-TM Marburg 博士岗位",
+      "u": "https://career.mpi-marburg.mpg.de/",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "随岗位滚动",
+      "o": "jobs",
+      "s": "https://career.mpi-marburg.mpg.de/"
+  },
+  "MSU_PSM": {
+      "n": "Michigan State University Plant, Soil and Microbial Sciences 研究生",
+      "u": "https://www.canr.msu.edu/plant_soil_microbial_sciences/",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://www.canr.msu.edu/plant_soil_microbial_sciences/"
+  },
+  "NCSU_CSS": {
+      "n": "North Carolina State University Crop and Soil Sciences 研究生",
+      "u": "https://cals.ncsu.edu/crop-and-soil-sciences/",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://cals.ncsu.edu/crop-and-soil-sciences/"
+  },
+  "OHIO_FST": {
+      "n": "The Ohio State University Food Science and Technology PhD",
+      "u": "https://fst.osu.edu/academics/graduate/future-graduate-students",
+      "l": "未明确",
+      "g": "3.0/4.0（院系研究生页最低）",
+      "d": "秋季：本国生与国际生 4 月 15 日；建议 2 月 1 日前递交。奖学金提名考虑截止 12 月 1 日。官方页只写月日，未写年份。不要求 GRE",
+      "o": "cycle",
+      "s": "https://fst.osu.edu/academics/graduate/future-graduate-students"
+  },
+  "RMIT": {
+      "n": "RMIT University 研究生研究",
+      "u": "https://www.rmit.edu.au/research/research-degrees",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://www.rmit.edu.au/research/research-degrees"
+  },
+  "SDSU": {
+      "n": "South Dakota State University 研究生",
+      "u": "https://www.sdstate.edu/graduate-school",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://www.sdstate.edu/graduate-school"
+  },
+  "SHEFFIELD": {
+      "n": "University of Sheffield 博士",
+      "u": "https://www.sheffield.ac.uk/postgraduate/phd",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://www.sheffield.ac.uk/postgraduate/phd"
+  },
+  "UGA_CSES": {
+      "n": "University of Georgia Crop and Soil Sciences 研究生",
+      "u": "https://cropsoil.uga.edu/",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://cropsoil.uga.edu/"
+  },
+  "UGOE": {
+      "n": "Georg-August-Universität Göttingen 博士",
+      "u": "https://www.uni-goettingen.de/en/472546.html",
+      "l": "未明确",
+      "g": "自然科学结构化博士项目一般须有相关硕士或同等学历，且成绩高于平均；GPA 未明确",
+      "d": "须先确定导师。个人博士通常无固定截止日期；结构化项目截止日期因项目而异",
+      "o": "rolling",
+      "s": "https://www.uni-goettingen.de/en/doctoral+process/583325.html"
+  },
+  "UMELB": {
+      "n": "University of Melbourne 研究生研究",
+      "u": "https://study.unimelb.edu.au/how-to-apply/graduate-research",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://study.unimelb.edu.au/how-to-apply/graduate-research"
+  },
+  "VT_SPES": {
+      "n": "Virginia Tech School of Plant and Environmental Sciences 研究生",
+      "u": "https://spes.vt.edu/",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "未公布",
+      "o": "none",
+      "s": "https://spes.vt.edu/"
+  },
+  "ZALF": {
+      "n": "ZALF 博士（学位须在合作大学注册）",
+      "u": "https://www.zalf.de/en/karriere/promovierende/Pages/default.aspx",
+      "l": "未明确",
+      "g": "未明确",
+      "d": "岗位多由第三方项目资助；也可持个人奖学金联系 ZALF 研究人员。语言、GPA 与截止日期未统一公布",
+      "o": "jobs",
+      "s": "https://www.zalf.de/en/karriere/promovierende/Pages/default.aspx"
   }
 }
