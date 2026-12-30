@@ -742,5 +742,101 @@
     "d": "加拿大谷物委员会本身不单独授予博士学位；面包与硬粒小麦研究由 Bin Xiao Fu 任项目负责人。研究生安排以合作大学及委员会公布为准",
     "o": "none",
     "s": "https://www.grainscanada.gc.ca/en/about-us/contact-us/sc-exp/bin-xiao-fu.html"
+  },
+  "UMN_PLPA": {
+    "n": "UMN Plant Pathology 研究生项目",
+    "u": "https://plpa.cfans.umn.edu/graduate-program/applying",
+    "l": "TOEFL 总分 79（写作 21、阅读 19）/ IELTS 总分 6.5（写作、阅读各 6.5）",
+    "g": "未明确",
+    "d": "全年可申请；秋季入学须在 12 月 1 日前交齐材料，逾期不保证审理。2026-12-01 已过。页面写明本轮 Ashish Ranjan、Senyu Chen、Dean Malvick、Cory Hirsch、Devanshi Khokhani 可能接收新生（名单更新于 2026-09-29）",
+    "dd": "2026-12-01",
+    "o": "cycle",
+    "s": "https://plpa.cfans.umn.edu/graduate-program/applying"
+  },
+  "PSU_AEPS": {
+    "n": "Penn State Agricultural and Environmental Plant Science 研究生项目",
+    "u": "https://plantscience.psu.edu/graduate/admissions/aeps",
+    "l": "按研究生院英语要求（院系申请页未列分数）",
+    "g": "未明确",
+    "d": "全年接受申请；录取决定通常在 1–2 月。学院与研究生院奖学金提名须在 12 月中旬前完成材料。建议先联系导师",
+    "o": "rolling",
+    "s": "https://plantscience.psu.edu/graduate/admissions/aeps"
+  },
+  "PSU_FOOD": {
+    "n": "Penn State Food Science 研究生项目",
+    "u": "https://foodscience.psu.edu/graduate/apply/faqs",
+    "l": "TOEFL iBT 80，口语不低于 19",
+    "g": "未明确",
+    "d": "全年接受申请。建议秋季入学 12 月 1 日前、春季入学 8 月 1 日前递交，以便考虑助理岗位；这是建议日期，不是硬截止。不要求 GRE",
+    "o": "rolling",
+    "s": "https://foodscience.psu.edu/graduate/apply/faqs"
+  },
+  "UKY_IPSS": {
+    "n": "University of Kentucky Integrated Plant and Soil Sciences 博士",
+    "u": "https://academics.uky.edu/programs/doctoral/integrated-plant-and-soil-sciences",
+    "l": "研究生院要求英语能力证明（招生页未列具体分数）",
+    "g": "本科 GPA 至少 2.75；研究生课程 3.0",
+    "d": "2027 秋季：国际生 2027-04-15，本国生 2027-07-23",
+    "dd": "2027-04-15",
+    "o": "cycle",
+    "s": "https://gradschool.uky.edu/admissions"
+  },
+  "UKY_AFS": {
+    "n": "University of Kentucky Animal and Food Sciences 博士",
+    "u": "https://academics.uky.edu/programs/doctoral/animal-and-food-sciences",
+    "l": "研究生院要求英语能力证明（招生页未列具体分数）",
+    "g": "本科 GPA 至少 2.75；研究生课程 3.0",
+    "d": "2027 秋季：国际生 2027-04-15，本国生 2027-07-23",
+    "dd": "2027-04-15",
+    "o": "cycle",
+    "s": "https://gradschool.uky.edu/admissions"
+  },
+  "UIUC_CPSC": {
+    "n": "University of Illinois Crop Sciences 研究生项目",
+    "u": "https://cropsciences.illinois.edu/future-students/admissions/graduate-admissions",
+    "l": "母语非英语者须提交 TOEFL 或 IELTS（目录未列本院分数线）",
+    "g": "最近 60 学分本科及研究生课程平均至少相当于 B；具体项目可要求更高",
+    "d": "随时接受申请，系里每月审理。奖学金考虑须在 12 月 5 日前收到申请",
+    "o": "rolling",
+    "s": "https://cropsciences.illinois.edu/future-students/admissions/graduate-admissions"
+  },
+  "SURREY_PHD": {
+    "n": "University of Surrey Biosciences and Medicine PhD",
+    "u": "https://www.surrey.ac.uk/postgraduate/biosciences-and-medicine-phd",
+    "l": "IELTS Academic 6.5，单项不低于 6.0",
+    "g": "通常须英国二等一（2:1）或同等学位",
+    "d": "2027 年 4 月入学截止 2027-01-17；奖学金可能另有更早截止。须先联系导师",
+    "dd": "2027-01-17",
+    "o": "cycle",
+    "s": "https://www.surrey.ac.uk/postgraduate/biosciences-and-medicine-phd"
+  },
+  "ERCIYES_FBE": {
+    "n": "Erciyes University 研究生院博士申请",
+    "u": "https://fbe.erciyes.edu.tr/",
+    "l": "博士申请须 YDS 或同等考试至少 55 分；英语授课项目要求更高",
+    "g": "以硕士学位申请博士通常须 GPA 至少 2.50/4.00",
+    "d": "研究生院说明每年秋季（约 7–8 月）和春季（约 12–1 月）发布申请公告，具体日期以当年公告为准",
+    "o": "none",
+    "s": "https://fbe.erciyes.edu.tr/tr/yardim/sikca-sorulan-sorular"
+  },
+  "KAUST_PHD": {
+    "n": "KAUST PhD 申请",
+    "u": "https://www.kaust.edu.sa/en/study/applying-to-kaust/",
+    "l": "IELTS Academic 总分 7、单项至少 6.5；TOEFL iBT 总分 5、单项至少 4.5；PTE 71。部分英语授课国家学位可豁免",
+    "g": "未明确",
+    "d": "2027 秋季第 2 轮截止 2027-01-03，第 3 轮截止 2027-03-21。日期为暂定。录取者获 KAUST Fellowship",
+    "dd": "2027-01-03",
+    "o": "cycle",
+    "s": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines"
+  },
+  "RUTGERS_FS": {
+    "n": "Rutgers Food Science 博士",
+    "u": "https://grad.rutgers.edu/academics/programs/food-science",
+    "l": "TOEFL iBT 99 / IELTS 7.0（食品科学研究生项目页）",
+    "g": "未明确",
+    "d": "秋季 12 月 15 日，春季 6 月 15 日。2027 秋季截止 2026-12-15 已过；下一轮春季截止 2027-06-15",
+    "dd": "2026-12-15",
+    "o": "cycle",
+    "s": "https://foodsci.rutgers.edu/Graduate/gradContent.php?c=application"
   }
 }
