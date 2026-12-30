@@ -620,5 +620,127 @@
     "d": "岗位制；Plant & Food Research 现为 Bioeconomy Science Institute 下属组别，空缺见该组招聘门户。该研究所本身不单独授予博士学位",
     "o": "jobs",
     "s": "https://www.bioeconomyscience.co.nz/about-us/careers"
+  },
+  "BHAM_BIO": {
+    "n": "University of Birmingham Biosciences PhD",
+    "u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/biosciences-phd",
+    "l": "以课程页国际入学要求为准",
+    "g": "相关学科 2.1 荣誉学位或同等学历，或相关硕士",
+    "d": "自拟课题全年可申请；若希望 9 月入学，建议 6 月 1 日前申请。已公布课题的截止日期以该课题为准",
+    "o": "rolling",
+    "s": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/biosciences-phd"
+  },
+  "EDIN_EASTBIO": {
+    "n": "University of Edinburgh EastBio Doctoral Landscape Award",
+    "u": "https://biology.ed.ac.uk/eastbio/eastbio-recruitment/how-to-apply",
+    "l": "须满足学校研究生英语要求",
+    "g": "二等一级荣誉学位或国际同等学历；不要求硕士",
+    "d": "2027 年入学申请截止 2026-11-16（SRUC 承办课题延至 2026-11-30）；不接受逾期申请",
+    "dd": "2026-11-16",
+    "o": "cycle",
+    "s": "https://biology.ed.ac.uk/eastbio/eastbio-recruitment/how-to-apply"
+  },
+  "BRISTOL_BIO": {
+    "n": "University of Bristol Biological Sciences PhD",
+    "u": "https://www.bristol.ac.uk/study/postgraduate/research/biological-sciences/",
+    "l": "英语要求为 profile E",
+    "g": "生物科学或相关学科二等一级荣誉学位或同等学历",
+    "d": "自费申请无固定截止；若 2027 年 9 月入学，海外生建议 2027-06-30 前、本土生建议 2027-07-31 前提交完整申请。资助课题截止以资助页为准",
+    "o": "rolling",
+    "s": "https://www.bristol.ac.uk/study/postgraduate/research/biological-sciences/"
+  },
+  "TTU_PSS": {
+    "n": "Texas Tech University Plant and Soil Science PhD",
+    "u": "https://www.depts.ttu.edu/pss/student-resources/programs/phdplan.php",
+    "l": "非英语授课院校毕业生：TOEFL 550/213/79 或 IELTS 6.5（研究生手册）",
+    "g": "未明确单一 GPA；录取综合评估申请材料，并与导师接收及资助相关",
+    "d": "研究生院建议春季 6 月 15 日、夏秋 1 月 15 日为优先日期；院系可另有截止",
+    "o": "rolling",
+    "s": "https://www.ttu.edu/admissions/graduate/how-to-apply/"
+  },
+  "CORNELL_PB": {
+    "n": "Cornell University Field of Plant Breeding MS/PhD",
+    "u": "https://cals.cornell.edu/school-integrative-plant-science/degrees-programs/msphd-graduate-fields/msphd-field-of-plant-breeding/application-field-of-plant-breeding",
+    "l": "母语非英语者须提交 TOEFL 或 IELTS；研究生院有最低分",
+    "g": "未明确单一 GPA；综合评估",
+    "d": "申请截止 12 月 1 日；不要求 GRE。本轮 2026-12-01 已过",
+    "dd": "2026-12-01",
+    "o": "cycle",
+    "s": "https://cals.cornell.edu/school-integrative-plant-science/degrees-programs/msphd-graduate-fields/msphd-field-of-plant-breeding/application-field-of-plant-breeding"
+  },
+  "LINCOLN_PHD": {
+    "n": "Lincoln University Doctor of Philosophy",
+    "u": "https://www.lincoln.ac.nz/study/study-programmes/programme-search/doctor-of-philosophy-phd/",
+    "l": "英语非母语者须满足学校英语要求",
+    "g": "相关研究生荣誉学位，至少二等一级或同等；此前学历须含重要研究成分",
+    "d": "须先确认导师可接收；可全年申请，具体入学安排以院系为准",
+    "o": "rolling",
+    "s": "https://www.lincoln.ac.nz/assets/Publications/PhD-Brochure.pdf"
+  },
+  "IRTA": {
+    "n": "IRTA 博士岗位（须同时注册大学博士项目）",
+    "u": "https://talent.irta.cat/en/jobs/",
+    "l": "以岗位广告为准；REWHEAT 岗位要求英语良好",
+    "g": "博士岗通常要求硕士或同等学历；GPA 未明确",
+    "d": "岗位制；博士候选人职位在 IRTA 招聘门户公布。IRTA 本身不单独授予博士学位，签约时须证明已获大学博士项目录取或注册",
+    "o": "jobs",
+    "s": "https://talent.irta.cat/en/pages/your-first-job-at-irta"
+  },
+  "URV": {
+    "n": "Universitat Rovira i Virgili 博士项目",
+    "u": "https://www.doctor.urv.cat/en/prospective-students/admission/",
+    "l": "以具体博士项目要求为准",
+    "g": "一般须持有官方学士及硕士或同等学历，合计至少 300 ECTS",
+    "d": "2026-27 学年第二阶段预报名 2027-01-11 至 2027-02-19；第一阶段已于 2026-11-02 结束",
+    "dd": "2027-02-19",
+    "o": "cycle",
+    "s": "https://www.doctor.urv.cat/en/prospective-students/admission/"
+  },
+  "BOKU": {
+    "n": "BOKU University 博士入学",
+    "u": "https://boku.ac.at/en/docservice/step-by-step-guide",
+    "l": "申请材料须为德语或英语；具体语言要求以项目为准",
+    "g": "须完成相关硕士或同等学位",
+    "d": "须先找到导师并取得指导确认。非欧盟申请人：冬季学期 7 月 31 日，夏季学期 12 月 31 日。具体博士岗位另有截止日期",
+    "o": "rolling",
+    "s": "https://boku.ac.at/en/docservice/step-by-step-guide"
+  },
+  "EXETER_BIO": {
+    "n": "University of Exeter Biological Sciences PhD",
+    "u": "https://www.exeter.ac.uk/study/pg-research/degrees/biosciences/",
+    "l": "英语要求为 Profile B2",
+    "g": "生物或相关学科一等或二等一级学位或同等学历",
+    "d": "9 月入学：国际生 6 月 30 日，本土生 7 月 31 日。资助课题按各自说明申请",
+    "dd": "2027-06-30",
+    "o": "cycle",
+    "s": "https://www.exeter.ac.uk/study/pg-research/degrees/biosciences/"
+  },
+  "KULEUVEN_PHD": {
+    "n": "KU Leuven 博士项目",
+    "u": "https://www.kuleuven.be/english/apply/application-instructions/instructions-doctoral",
+    "l": "须能以英语参与研究",
+    "g": "相关弗拉芒硕士或海外同等学位，通常须达到 distinction；或以高质量论文证明；也可通过预博士考试",
+    "d": "无统一申请截止；具体导师或项目可另设截止。申请人不能自行启动申请，须由 KU Leuven 导师发起",
+    "o": "rolling",
+    "s": "https://www.kuleuven.be/english/apply/application-instructions/instructions-doctoral"
+  },
+  "UMANITOBA_FHNS": {
+    "n": "University of Manitoba Human Nutritional Sciences PhD",
+    "u": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/human-nutritional-sciences-phd",
+    "l": "须满足研究生院英语要求",
+    "g": "硕士课程 GPA 至少 3.5（曼尼托巴大学同等标准）；须已确定论文导师",
+    "d": "国际生：秋季 1 月 8 日，冬季 3 月 15 日，夏季 8 月 1 日。加拿大及美国申请者：秋季 6 月 1 日，冬季 10 月 1 日，夏季 2 月 1 日",
+    "dd": "2027-01-08",
+    "o": "cycle",
+    "s": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/human-nutritional-sciences-phd"
+  },
+  "CGC": {
+    "n": "Canadian Grain Commission 谷物研究（博士学位须在合作大学注册）",
+    "u": "https://www.canada.ca/en/grain-commission/services/science/research-programs.html",
+    "l": "以合作大学要求为准",
+    "g": "未明确",
+    "d": "加拿大谷物委员会本身不单独授予博士学位；面包与硬粒小麦研究由 Bin Xiao Fu 任项目负责人。研究生安排以合作大学及委员会公布为准",
+    "o": "none",
+    "s": "https://www.grainscanada.gc.ca/en/about-us/contact-us/sc-exp/bin-xiao-fu.html"
   }
 }
