@@ -228,5 +228,10 @@
     "date": "2026-12-30",
     "title": "补录对话中点名且尚未入库的导师：新增 88 位（含 4 位高匹配）与 10 个项目",
     "detail": "按 2026-12-30 要求，把过往对话中当作潜在博士导师点名、但网站尚未收录的人，在核对官方页后补入。基线为 main 上 266 条记录。未删除既有记录、项目键或日志，未改既有 id 与首次收录日期 a。新增记录首次收录日期为 2026-12-30。新增高匹配 4 位：us-zhang-guorong（官方育种目标包括制粉与烘焙品质）、us-smith-scott（官方页写明研究损伤小麦粉以提高烘焙品质）、uk-grassby（官方专长包括抗性淀粉）、us-karwe（系教师名单列出微波烘焙）。其余新增为非高匹配。已退休并标已退休：Donald Thompson、Gregory Ziegler、Gail Taylor、Graham Moore。Lauren Brzozowski 实验室招生页写明目前没有研究生空缺，标为已截止。剑桥 Biosciences DTP 本轮截止已过，相关新增记录标为已截止。David Van Sanford 的学院与小麦育种官方页仍列为 Professor / Principal Investigator，未标已退休。新增国家：土耳其、沙特阿拉伯。页面静态文案中的国家数改为与当前记录一致。未收录：名单中的候选人此前均不在库，故无因已在库而跳过的人员。明确不加入：Ella Booth、Simardeep Kaur、Sabrina Geisslitz、Paula Castellari、Aniek Tiggeloven、Luis Esquivel Cervantes、Megan Engel、Ayax Del Valle、闫月明、叶兴国。Charles Brennan 的奥塔哥大学页面本次返回 403，未能打开官方人员页。Yongfang Wan 的 Rothamsted 人员页本次返回 403，未能核验。Anneke Prins 的 Rothamsted 官方页确认其为植物生物化学家，但未证明可独立指导博士。Richard Bell 的 Murdoch 官方名单仅列为 Emeritus Professor，本次打开的页面未确认其当前导师身份。Michael Rychlik 按排除条件未收录：对话只把他当作微量成分分析人员，而不是作为导师点名收录。未编造邮箱、截止日期或研究方向。"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "补录 Lingling Liu：新增 1 位导师与 1 个项目",
+    "detail": "按 2026-12-30 要求，补录对话中讨论过、但网站尚未收录的 University of Georgia 导师 Lingling Liu。基线为 main 上 354 条记录。未删除既有记录、项目键或日志，未改既有 id 与首次收录日期 a。新增 us-liu-lingling：学院官方人员页职称为 Assistant Professor，ECAM 学院页将其列为该学院助理教授；研究方向按官方人员页写入农业废弃物增值利用、纳米纤维素、包埋、生物基涂层与包装膜，以及食品消化、营养与货架期。与小麦蛋白、谷物质量、食品消化兴趣仅为部分交叉，未标高匹配。官方页未列出在招博士岗位或该导师单独截止日期，故未写 ad、add 或 x。新增项目键 UGA_BAE，申请要求取自学院研究生招生页与研究生院英语要求页；官方截止说明只写月日、未写年份，故未写 dd。未加入闫月明、Charles Brennan、Hanna Poffenbarger、Paula Castellari。"
   }
 ]

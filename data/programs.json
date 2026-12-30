@@ -838,5 +838,14 @@
     "dd": "2026-12-15",
     "o": "cycle",
     "s": "https://foodsci.rutgers.edu/Graduate/gradContent.php?c=application"
+  },
+  "UGA_BAE": {
+    "n": "University of Georgia Biological and Agricultural Engineering PhD",
+    "u": "https://engineering.uga.edu/prospective-students/graduate/",
+    "l": "TOEFL：2026-01-21 及以前总分 80（口语与写作至少 20）；2026-01-22 起总分 4.5（口语与写作至少 4）。IELTS 总分 6.5，单项不低于 6.0。学院招生页仍写 TOEFL 总分 80、口语与写作至少 20，IELTS 总分 6.5、单项不低于 6.0",
+    "g": "3.00/4.00（学院研究生招生页；博士申请通常须已完成学士与硕士）",
+    "d": "资助优先考虑：秋季 12 月 15 日，春季 9 月 15 日。研究生院仍审理至：国际生秋季 4 月 15 日、春季 10 月 15 日；本国生秋季 7 月 1 日、春季 11 月 15 日。学院页写明 Fall 2026、Spring 2027、Fall 2027 免 GRE。官方页只写月日，未写这些日期所属年份",
+    "o": "cycle",
+    "s": "https://engineering.uga.edu/prospective-students/graduate/"
   }
 }
