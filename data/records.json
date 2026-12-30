@@ -18878,17 +18878,18 @@
   {
     "id": "dk-martinez",
     "n": "Mario Martinez-Martinez",
-    "t": "Associate Professor；Sapere Aude Research Leader",
-    "r": "淀粉与食品生物聚合物结构、面包老化、植物蛋白挤压结构化",
-    "i": "Aarhus University",
-    "d": "未明确",
+    "t": "Associate Professor, Aarhus University；Profesor Titular, University of Valladolid",
+    "r": "淀粉与食品生物聚合物结构、面包老化、植物蛋白挤压结构化；淀粉结构与消化",
+    "i": "Aarhus University / University of Valladolid",
+    "d": "Department of Food Science",
     "c": "丹麦",
     "k": "FP",
-    "h": "https://www.au.dk/vis/person/mm%40food.au.dk",
+    "h": "https://www.au.dk/en/mm@food.au.dk/",
     "p": "AU_TECH",
     "f": true,
     "a": "2026-12-30",
-    "v": "2026-12-30"
+    "v": "2026-12-30",
+    "s": "https://innograinlab.uva.es/mario-martinez/"
   },
   {
     "id": "dk-poulsen",
@@ -23236,21 +23237,6 @@
     "k": "F",
     "h": "https://www.uv.es/uvweb/doctoral-food-sciences/en/presentation/professorat-1286038466055.html",
     "p": "UNIVERSITY_OF_VALENCIAIATA",
-    "f": false,
-    "a": "2026-12-30",
-    "v": "2026-12-30"
-  },
-  {
-    "id": "es-martinez",
-    "n": "Mario M. Martínez",
-    "t": "Associate Professor（Profesor Titular）；InnoGrainLab协调人",
-    "r": "淀粉结构与消化",
-    "i": "Aarhus University",
-    "d": "未明确",
-    "c": "西班牙",
-    "k": "C",
-    "h": "https://portaldelaciencia.uva.es/investigadores/195709/detalle?lang=de",
-    "p": "AU_TECH",
     "f": false,
     "a": "2026-12-30",
     "v": "2026-12-30"
