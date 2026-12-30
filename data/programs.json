@@ -838,5 +838,24 @@
     "dd": "2026-12-15",
     "o": "cycle",
     "s": "https://foodsci.rutgers.edu/Graduate/gradContent.php?c=application"
+  },
+  "UGA_BAE": {
+    "n": "University of Georgia Biological and Agricultural Engineering PhD",
+    "u": "https://engineering.uga.edu/prospective-students/graduate/",
+    "l": "TOEFL：2026-01-21 及以前总分 80（口语与写作至少 20）；2026-01-22 起总分 4.5（口语与写作至少 4）。IELTS 总分 6.5，单项不低于 6.0。学院招生页仍写 TOEFL 总分 80、口语与写作至少 20，IELTS 总分 6.5、单项不低于 6.0",
+    "g": "3.00/4.00（学院研究生招生页；博士申请通常须已完成学士与硕士）",
+    "d": "资助优先考虑：秋季 12 月 15 日，春季 9 月 15 日。研究生院仍审理至：国际生秋季 4 月 15 日、春季 10 月 15 日；本国生秋季 7 月 1 日、春季 11 月 15 日。学院页写明 Fall 2026、Spring 2027、Fall 2027 免 GRE。官方页只写月日，未写这些日期所属年份",
+    "o": "cycle",
+    "s": "https://engineering.uga.edu/prospective-students/graduate/"
+  },
+  "UMD_NFSC": {
+    "n": "University of Maryland Nutrition and Food Science (NUTR/FDSC) PhD",
+    "u": "https://nfsc.umd.edu/graduate/graduate-admissions",
+    "l": "院系招生页写国际生 TOEFL iBT 总分 100 或 IELTS 7。前瞻学生页写英语能力按研究生院要求。研究生院完全录取线：2026-01-20 及以前 TOEFL iBT 总分 96；2026-01-21 起新版总分 5；IELTS 总分 7；PTE 68",
+    "g": "3.0/4.0（院系招生页本科最低；博士目录写明保持学业进度须 GPA 3.0）",
+    "d": "研究生目录：秋季入学 2026-12-15，春季入学 2026-09-30（本国生与国际生相同）。院系招生页与前瞻学生页只写秋季 12 月 15 日、春季 9 月 30 日，未写年份。目录所列 2026 年秋季与春季截止均已过。须先确定愿意接收的导师。院系招生页仍写须提交 GRE，前瞻学生页写目前已豁免 GRE",
+    "dd": "2026-12-15",
+    "o": "cycle",
+    "s": "https://academiccatalog.umd.edu/graduate/programs/nutrition-food-science-nfsc/"
   }
 }
