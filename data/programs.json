@@ -1168,4 +1168,212 @@
       "o": "jobs",
       "s": "https://www.zalf.de/en/karriere/promovierende/Pages/default.aspx"
   }
+,
+  "UNIFR": {
+    "n": "University of Fribourg 博士",
+    "u": "https://www.unifr.ch/graduatecampus/en/phd-candidates/start-phd/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.unifr.ch/graduatecampus/en/phd-candidates/start-phd/"
+  },
+  "HESSO": {
+    "n": "HES-SO 合作博士（须与授位大学联合培养）",
+    "u": "https://www.hes-so.ch/recherche-innovation/doctorat-et-carrieres-academiques/formation-doctorale/futur-es-doctorant-es",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.hes-so.ch/recherche-innovation/doctorat-et-carrieres-academiques/formation-doctorale/futur-es-doctorant-es"
+  },
+  "BFH": {
+    "n": "Bern University of Applied Sciences 合作博士",
+    "u": "https://www.bfh.ch/hafl/en/research/research-areas/lebensmitteltechnologie/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.bfh.ch/hafl/en/research/research-areas/lebensmitteltechnologie/"
+  },
+  "UNIGE": {
+    "n": "University of Geneva 博士",
+    "u": "https://www.unige.ch/fitzpatricklab/index.php/positions",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.unige.ch/fitzpatricklab/index.php/positions"
+  },
+  "FFHS": {
+    "n": "Fernfachhochschule Schweiz 研究合作（博士学位须在合作大学注册）",
+    "u": "https://www.ffhs.ch/de/forschung/gesundheit/team",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.ffhs.ch/de/forschung/gesundheit/team"
+  },
+  "UNIBE": {
+    "n": "University of Bern 博士",
+    "u": "https://www.ips.unibe.ch/aboutus/personen/development/prof_dr_tadele_zerihun/index_eng.html",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.ips.unibe.ch/aboutus/personen/development/prof_dr_tadele_zerihun/index_eng.html"
+  },
+  "EPFL": {
+    "n": "EPFL 博士",
+    "u": "https://www.epfl.ch/education/phd/edms-molecular-life-sciences/edms-open-positions/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.epfl.ch/education/phd/edms-molecular-life-sciences/edms-open-positions/"
+  },
+  "FIBL": {
+    "n": "FiBL Switzerland 研究合作（博士学位须在合作大学注册）",
+    "u": "https://www.fibl.org/en/about-us/team/charles-raphael",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.fibl.org/en/about-us/team/charles-raphael"
+  },
+  "GROUNDWORK": {
+    "n": "GroundWork 研究合作（博士学位须在合作大学注册）",
+    "u": "https://nutrition-growth.kenes.com/meet-the-speakers/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://nutrition-growth.kenes.com/meet-the-speakers/"
+  },
+  "SNHF": {
+    "n": "Swiss Nutrition and Health Foundation 研究合作（博士学位须在合作大学注册）",
+    "u": "https://www.biopole.ch/swiss-nutrition-and-health-foundation-micronutrient-deficiency/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.biopole.ch/swiss-nutrition-and-health-foundation-micronutrient-deficiency/"
+  },
+  "SWISSTPH": {
+    "n": "Swiss Tropical and Public Health Institute 博士（通常与合作大学注册）",
+    "u": "https://www.swisstph.ch/en/staff/profile/people/tanja-barth-jaeggi",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.swisstph.ch/en/staff/profile/people/tanja-barth-jaeggi"
+  },
+  "UNILU": {
+    "n": "University of Lucerne 博士",
+    "u": "https://www.unilu.ch/fakultaeten/gmf/professuren-lehrende-forschende/titularprofessuren/prof-dr-sc-nat-claudio-perret/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.unilu.ch/fakultaeten/gmf/professuren-lehrende-forschende/titularprofessuren/prof-dr-sc-nat-claudio-perret/"
+  },
+  "SSNS": {
+    "n": "Swiss Sports Nutrition Society 研究合作（博士学位须在合作大学注册）",
+    "u": "https://www.ssns.ch/ssns/board/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.ssns.ch/ssns/board/"
+  },
+  "CSU_SCS": {
+    "n": "Colorado State University Soil and Crop Sciences 研究生",
+    "u": "https://agsci.colostate.edu/soilcrop/student-resources/graduate-student-resources/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://agsci.colostate.edu/soilcrop/student-resources/graduate-student-resources/"
+  },
+  "WISC_PAS": {
+    "n": "University of Wisconsin-Madison Plant and Agroecosystem Sciences 研究生",
+    "u": "https://plantbreeding.wisc.edu/prospective-students/application-information/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://plantbreeding.wisc.edu/prospective-students/application-information/"
+  },
+  "OSU_FOOD": {
+    "n": "Oregon State University Food Science and Technology 研究生",
+    "u": "https://foodsci.oregonstate.edu/directory/people/younas-dadmohammadi",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://foodsci.oregonstate.edu/directory/people/younas-dadmohammadi"
+  },
+  "PURDUE_AGRY": {
+    "n": "Purdue University Agronomy 研究生",
+    "u": "https://ag.purdue.edu/directory/mohamm20",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://ag.purdue.edu/directory/mohamm20"
+  },
+  "CORNELL_FOOD": {
+    "n": "Cornell University Food Science 研究生",
+    "u": "https://cals.cornell.edu/people/elad-tako",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://cals.cornell.edu/people/elad-tako"
+  },
+  "UCD_FOOD": {
+    "n": "University of California, Davis Food Science and Technology 研究生",
+    "u": "https://foodscience.ucdavis.edu/people/gail-bornhorst",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://foodscience.ucdavis.edu/people/gail-bornhorst"
+  },
+  "UNL_FDST": {
+    "n": "University of Nebraska-Lincoln Food Science and Technology 研究生",
+    "u": "https://foodscience.unl.edu/application-admission-master-and-doctoral-degree/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://foodscience.unl.edu/application-admission-master-and-doctoral-degree/"
+  },
+  "WMC": {
+    "n": "Wheat Marketing Center 研究合作（博士学位须在合作大学注册）",
+    "u": "https://wmcinc.org/team/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://wmcinc.org/team/"
+  },
+  "UMAINE": {
+    "n": "University of Maine 研究生",
+    "u": "https://extension.umaine.edu/about/staff-directory/ellen-mallory/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://extension.umaine.edu/about/staff-directory/ellen-mallory/"
+  },
+  "UVM": {
+    "n": "University of Vermont 研究生",
+    "u": "https://www.uvm.edu/extension/profile/heather-darby",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "未公布",
+    "o": "none",
+    "s": "https://www.uvm.edu/extension/profile/heather-darby"
+  }
 }
