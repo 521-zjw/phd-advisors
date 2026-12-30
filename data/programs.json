@@ -1375,5 +1375,14 @@
     "d": "未公布",
     "o": "none",
     "s": "https://www.uvm.edu/extension/profile/heather-darby"
+  },
+  "UIUC_FSHN": {
+    "n": "University of Illinois Food Science and Human Nutrition 博士",
+    "u": "https://fshn.illinois.edu/future-students/admissions/graduate-admissions",
+    "l": "院系招生页写非英语母语申请人应提交 TOEFL/IELTS，最低分见研究生院。研究生院国际生页：TOEFL iBT 完全录取 5.0（2026-01-20 之后的成绩）或 103（此前），有限录取 4.0 或 79；IELTS Academic 完全录取 7.5、有限录取 6.5；Duolingo 完全录取 135、有限录取 115。院系未另列更高分数",
+    "g": "3.0（A=4.0，院系研究生招生页本科最低）",
+    "d": "秋季：12 月 1 日前材料齐全者优先考虑录取与全校奖学金提名，逾期最终截止 5 月 15 日；春季截止 10 月 1 日，春季不授予奖学金。官方页只写月日，未写年份。论文型博士须在提交申请后找到愿意担任导师的教师。GRE 不要求",
+    "o": "cycle",
+    "s": "https://grad.illinois.edu/admissions/international-applicants"
   }
 }
