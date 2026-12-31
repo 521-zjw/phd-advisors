@@ -289,5 +289,10 @@
     "date": "2026-12-30",
     "title": "按电子表格补录未入库导师：新增 854 位",
     "detail": "按 2026-12-30 要求，把 Junwei Zhang 电子表格中尚未入库的人员追加进库。基线为 main 上 654 条记录、151 个项目、57 条日志。待加入名单 856 人，对照姓名变体、昵称、中间名缩写、重音和连字符后，已在库人员未重复追加。未加入 Leonhard Maria Vidal、Hans Ewigmann、Clemens Schuster、Thekla Alpers；Mariana Schuster 与 Clemens Schuster 不是同一人。未加入无个人姓名的团队行，也未再次加入已在库的 Paul Boulos Chalhoub。电子表格把同一人写成两条：其他国家页的 Mario Martinez-Martinez（论文署名 Mario M. Martinez，Aarhus University）与 Mario M. Martínez（University of Valladolid 主要单位；Aarhus University 兼任）。Aarhus 官方页 https://www.au.dk/en/mm@food.au.dk/ 写作 Mario Martinez-Martinez，职称为 Associate Professor，Department of Food Science；Valladolid InnograinLab 官方页 https://innograinlab.uva.es/mario-martinez/ 写作 Mario Martínez Martínez，主职为 Profesor Titular，并列为 Aarhus University 兼任。本次只保留 dk-martinez，姓名用 Mario Martinez-Martinez，机构写 Aarhus University / University of Valladolid，并删除重复的新记录 es-martinez。本次追加 854 位，其中高匹配 61 位；高匹配仅在研究方向为小麦贮藏蛋白、面筋、烘焙、小麦品质或密切相关的谷物蛋白工作时标记。新增项目键 139 个，仅用于原先没有项目键的机构；新项目的语言、GPA 与截止日期未编造，分别记为未明确、未明确、未公布。首次收录日期与核实日期均为 2026-12-30。未删除既有记录、项目键或日志，未改既有 id、首次收录日期、项目键或旧日志。未能加入：Andreas Stolle（Friedrich Schiller University Jena；电子表格无主页，且未能核到与该校对应的官方人员页）。"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "英国、瑞士、瑞典新增 91 位导师候选与科研合作联系人",
+    "detail": "本次新增英国 48 位、瑞士 16 位、瑞典 27 位，合计收录 1599 人。新增人选中，15 位高匹配，研究涉及小麦贮藏蛋白、面筋网络、烘焙或面包营养。另收录 39 位交叉方向人选及 37 位科研合作联系人。可搜索“科研合作”查找合作人员。补充 35 个博士申请、职位或研究合作入口。未确认本批人选有 2027 年资助名额，欢迎咨询不代表有在招岗位。"
   }
 ]

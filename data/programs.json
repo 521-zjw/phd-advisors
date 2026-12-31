@@ -2654,5 +2654,320 @@
     "d": "未公布",
     "o": "none",
     "s": "https://innograinlab.uva.es/manuel-gomez/"
+  },
+  "TEESSIDE_PGR": {
+    "n": "Teesside University 博士申请",
+    "u": "https://www.tees.ac.uk/research/how_apply.cfm",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.tees.ac.uk/research/how_apply.cfm"
+  },
+  "SURREY_PGR": {
+    "n": "University of Surrey 博士申请",
+    "u": "https://www.surrey.ac.uk/doctoral-college/prospective-postgraduate-researchers/application-guidance",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.surrey.ac.uk/doctoral-college/prospective-postgraduate-researchers/application-guidance"
+  },
+  "BRUNEL_PGR": {
+    "n": "Brunel University of London 博士申请",
+    "u": "https://www.brunel.ac.uk/research/Research-degrees/How-to-apply",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.brunel.ac.uk/research/Research-degrees/How-to-apply"
+  },
+  "NOTTINGHAM_PGR": {
+    "n": "University of Nottingham 博士申请",
+    "u": "https://www.nottingham.ac.uk/pgstudy/postgraduate-research/apply/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.nottingham.ac.uk/pgstudy/postgraduate-research/apply/"
+  },
+  "BFH_HAFL_AGRO": {
+    "n": "BFH-HAFL 农艺与植物育种研究合作（联合培养须另确认）",
+    "u": "https://www.bfh.ch/gesundheit/de/forschung/forschungsbereiche/ackerbau-pflanzenzuechtung/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "科研合作入口，博士注册与截止时间须向合作大学确认",
+    "o": "none",
+    "s": "https://www.bfh.ch/gesundheit/de/forschung/forschungsbereiche/ackerbau-pflanzenzuechtung/"
+  },
+  "SRUC_PGR": {
+    "n": "Scotland’s Rural College 研究生研究机会",
+    "u": "https://www.sruc.ac.uk/research/postgraduate-research-opportunities/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按具体岗位或项目公告确认",
+    "o": "jobs",
+    "s": "https://www.sruc.ac.uk/research/postgraduate-research-opportunities/"
+  },
+  "MMU_PGR": {
+    "n": "Manchester Metropolitan University 博士申请",
+    "u": "https://www.mmu.ac.uk/study/postgraduate/research-study/phd/how-to-apply",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.mmu.ac.uk/study/postgraduate/research-study/phd/how-to-apply"
+  },
+  "BHAM_PGR": {
+    "n": "University of Birmingham 博士申请（全校）",
+    "u": "https://www.birmingham.ac.uk/study/postgraduate/research/how-to-apply",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.birmingham.ac.uk/study/postgraduate/research/how-to-apply"
+  },
+  "HKR_PHD": {
+    "n": "Kristianstad University 博士申请",
+    "u": "https://www.hkr.se/en/research/doctoral-studies/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按具体岗位或项目公告确认",
+    "o": "jobs",
+    "s": "https://www.hkr.se/en/research/doctoral-studies/"
+  },
+  "PLYMOUTH_PGR": {
+    "n": "University of Plymouth 博士申请",
+    "u": "https://www.plymouth.ac.uk/study/research-degrees/apply",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.plymouth.ac.uk/study/research-degrees/apply"
+  },
+  "UNIBE_CLIMATE": {
+    "n": "University of Bern 气候科学博士",
+    "u": "https://www.climatestudies.unibe.ch/admission/phd/index_eng.html",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.climatestudies.unibe.ch/admission/phd/index_eng.html"
+  },
+  "BANGOR_PGR": {
+    "n": "Bangor University 博士申请",
+    "u": "https://www.bangor.ac.uk/study/postgraduate-research/apply",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.bangor.ac.uk/study/postgraduate-research/apply"
+  },
+  "NIAB_PHD": {
+    "n": "NIAB 联合培养博士",
+    "u": "https://www.niab.com/phds-at-niab",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.niab.com/phds-at-niab"
+  },
+  "KCL_PGR": {
+    "n": "King’s College London 博士申请",
+    "u": "https://www.kcl.ac.uk/study/postgraduate-research/how-to-apply",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.kcl.ac.uk/study/postgraduate-research/how-to-apply"
+  },
+  "NORTHUMBRIA_PGR": {
+    "n": "Northumbria University 博士申请",
+    "u": "https://www.northumbria.ac.uk/research/postgraduate-research-degrees/how-to-apply",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.northumbria.ac.uk/research/postgraduate-research-degrees/how-to-apply"
+  },
+  "EARLHAM_PHD": {
+    "n": "Earlham Institute 博士项目与职位",
+    "u": "https://www.earlham.ac.uk/studentship-vacancies",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按具体岗位或项目公告确认",
+    "o": "jobs",
+    "s": "https://www.earlham.ac.uk/studentship-vacancies"
+  },
+  "LANCASTER_LEC": {
+    "n": "Lancaster Environment Centre 博士项目",
+    "u": "https://www.lancaster.ac.uk/lec/graduate-school/phd/phd-opportunities/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.lancaster.ac.uk/lec/graduate-school/phd/phd-opportunities/"
+  },
+  "LSBU_PGR": {
+    "n": "London South Bank University 博士申请",
+    "u": "https://www.lsbu.ac.uk/study/postgraduate/research-degrees/lsbu-doctoral-college/how-to-apply",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.lsbu.ac.uk/study/postgraduate/research-degrees/lsbu-doctoral-college/how-to-apply"
+  },
+  "IMPERIAL_PGR": {
+    "n": "Imperial College London 博士申请",
+    "u": "https://www.imperial.ac.uk/study/apply/postgraduate-doctoral/application-process/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.imperial.ac.uk/study/apply/postgraduate-doctoral/application-process/"
+  },
+  "CCCU_PGR": {
+    "n": "Canterbury Christ Church University 博士申请",
+    "u": "https://www.canterbury.ac.uk/study-here/applying/applying-for-a-postgraduate-degree",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.canterbury.ac.uk/study-here/applying/applying-for-a-postgraduate-degree"
+  },
+  "ABER_IBERS": {
+    "n": "Aberystwyth University 研究型学位申请",
+    "u": "https://www.aber.ac.uk/en/study-with-us/pg-studies/apply/research/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.aber.ac.uk/en/study-with-us/pg-studies/apply/research/"
+  },
+  "LJMU_PGR": {
+    "n": "Liverpool John Moores University 博士申请",
+    "u": "https://www.ljmu.ac.uk/study/postgraduate-students/how-to-apply/applying-for-a-phd",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.ljmu.ac.uk/study/postgraduate-students/how-to-apply/applying-for-a-phd"
+  },
+  "STIRLING_PGR": {
+    "n": "University of Stirling 博士申请",
+    "u": "https://www.stir.ac.uk/research/research-degrees/how-to-apply-for-our-research-degrees/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.stir.ac.uk/research/research-degrees/how-to-apply-for-our-research-degrees/"
+  },
+  "BATH_PGR": {
+    "n": "University of Bath 博士申请",
+    "u": "https://www.bath.ac.uk/guides/how-to-apply-for-doctoral-study/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.bath.ac.uk/guides/how-to-apply-for-doctoral-study/"
+  },
+  "EXETER_PGR": {
+    "n": "University of Exeter 研究型博士申请（全校）",
+    "u": "https://www.exeter.ac.uk/study/pg-research/apply/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.exeter.ac.uk/study/pg-research/apply/"
+  },
+  "MIUN_PHD": {
+    "n": "Mid Sweden University 博士申请",
+    "u": "https://www.miun.se/en/utbildning/program/doctoral-studies/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按具体岗位或项目公告确认",
+    "o": "jobs",
+    "s": "https://www.miun.se/en/utbildning/program/doctoral-studies/"
+  },
+  "GU_SE_PHD": {
+    "n": "University of Gothenburg 博士申请",
+    "u": "https://www.gu.se/en/doctoral-studies/apply-to-doctoral-studies",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按具体岗位或项目公告确认",
+    "o": "jobs",
+    "s": "https://www.gu.se/en/doctoral-studies/apply-to-doctoral-studies"
+  },
+  "DSP_DELL": {
+    "n": "Delley Seeds and Plants 谷物育种合作（需联系授位大学）",
+    "u": "https://www.dsp-delley.ch/fr/especes/cereales/?art=1",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "科研合作入口，博士注册与截止时间须向合作大学确认",
+    "o": "none",
+    "s": "https://www.dsp-delley.ch/fr/especes/cereales/?art=1"
+  },
+  "GZPK": {
+    "n": "gzpk 小麦育种合作（需联系授位大学）",
+    "u": "https://www.gzpk.ch/pflanzenzuechtung/kulturen/getreide/weizen/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "科研合作入口，博士注册与截止时间须向合作大学确认",
+    "o": "none",
+    "s": "https://www.gzpk.ch/pflanzenzuechtung/kulturen/getreide/weizen/"
+  },
+  "RISE_SE": {
+    "n": "RISE 研究合作及联合博士岗位",
+    "u": "https://www.ri.se/en/about-rise/work-with-us/we-like-students",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按具体岗位或项目公告确认",
+    "o": "jobs",
+    "s": "https://www.ri.se/en/about-rise/work-with-us/we-like-students"
+  },
+  "CAMPDEN_FOOD": {
+    "n": "Campden BRI Food Consortium 产学合作博士",
+    "u": "https://www.campdenbri.co.uk/research/consortium/food-consortium.php",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.campdenbri.co.uk/research/consortium/food-consortium.php"
+  },
+  "OXFORD_BIOL": {
+    "n": "University of Oxford DPhil in Biology",
+    "u": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-biology",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按学科与资助项目分别确认",
+    "o": "none",
+    "s": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-biology"
+  },
+  "KEW_PHD": {
+    "n": "Royal Botanic Gardens, Kew 合作博士机会",
+    "u": "https://www.kew.org/science/training-and-education/phd-opportunities/available-phd-opportunities",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按具体岗位或项目公告确认",
+    "o": "jobs",
+    "s": "https://www.kew.org/science/training-and-education/phd-opportunities/available-phd-opportunities"
+  },
+  "FIBL_CH": {
+    "n": "FiBL Switzerland 科研合作与职位（需联系授位大学）",
+    "u": "https://www.fibl.org/en/about-us/career/vacancies",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按具体岗位或项目公告确认",
+    "o": "jobs",
+    "s": "https://www.fibl.org/en/about-us/career/vacancies"
+  },
+  "QUADRAM_PHD": {
+    "n": "Quadram Institute 博士与学生研究机会",
+    "u": "https://quadram.ac.uk/about/student-opportunities/",
+    "l": "未明确",
+    "g": "未明确",
+    "d": "按具体岗位或项目公告确认",
+    "o": "jobs",
+    "s": "https://quadram.ac.uk/about/student-opportunities/"
   }
 }
